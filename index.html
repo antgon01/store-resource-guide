@@ -58,6 +58,7 @@ header{background:var(--olive);color:#fff;border-bottom:4px solid var(--lime)}
 @media(max-width:700px){.bar input{display:none}.bar .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:2px;-webkit-overflow-scrolling:touch}.bar .wrap::-webkit-scrollbar{display:none}.bar a{font-size:16px;padding:6px 10px}}
 </style>
 <nav class="bar" aria-label="Sections"><div class="wrap"><a href="#now">What's new</a><a href="#calendar">Promo calendar</a><a href="#promos">Signs</a><a href="#training">Training</a><a href="#buyers">For buyers</a><a href="#logos">Logos</a><a href="#menu">Menu images</a><input id="q" type="search" placeholder="Search" aria-label="Search resources"></div></nav>
+<div class="wrap" id="rs" role="status" hidden></div>
 
 <style>
 section{padding:40px 0 8px}
@@ -81,7 +82,7 @@ section{padding:40px 0 8px}
 .set{width:100%;min-height:44px;font-size:16px}
 .tag{display:inline-block;font:600 13px "Barlow Semi Condensed",sans-serif;padding:3px 10px;border-radius:10px;background:var(--soft);color:var(--olive)}
 :root[data-theme=dark] .tag,.tag{color:light-dark(#31400E,#cfe79a)}
-.empty{color:var(--mut)}
+[hidden]{display:none!important}.empty{color:var(--mut)}#rs{padding-top:18px;color:var(--mut);font:500 16px "Barlow",sans-serif}#rs b{color:var(--ink)}#rs button{margin-left:10px;border:1.5px solid currentColor;background:none;color:inherit;border-radius:18px;padding:4px 14px;font:600 14px "Barlow Semi Condensed",sans-serif;cursor:pointer}#rs .nt{margin-top:6px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}.chip{min-height:40px;padding:0 16px;border-radius:20px;border:1px solid var(--line);background:var(--card);cursor:pointer;font:600 16px "Barlow Semi Condensed",sans-serif}.chip[aria-pressed=true]{background:var(--olive);color:#fff;border-color:var(--olive)}
 .dl.alt{background:var(--olive)}
 .desc{background:var(--soft);border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.5}.desc p{margin:0 0 8px}.cp{border:1px solid light-dark(#31400E,#cfe79a);background:transparent;color:light-dark(#31400E,#cfe79a);border-radius:16px;min-height:32px;padding:0 12px;font:600 14px "Barlow Semi Condensed",sans-serif;cursor:pointer}
@@ -167,10 +168,15 @@ const ICON='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5v9m0 0L4.
 const qdl=(url,label)=>`<a class="dlq" href="${esc(url)}" target="_blank" rel="noopener">${ICON}${label||"Download"}</a>`;
 const files=fs=>fs&&fs.length?`<ul class="files">${fs.map(f=>`<li${f.thumb?' class="th"':""}>${f.thumb?`<img class="fth" src="${esc(f.thumb)}" alt=""${f.dk?' style="background:#31400E"':""}>`:""}<div><b>${esc(f.name)}</b><span>${esc(f.fmt)}${f.size?" · "+esc(f.size):""}</span></div>${qdl(f.url)}</li>`).join("")}</ul>`:"";
 const allBtn=(url,label)=>url?`<a class="dlq set" href="${esc(url)}" target="_blank" rel="noopener">${label}</a>`:"";
-let D=null,line=null;const today=new Date();
+let D=null,line=null,Q="";const today=new Date();
 const isNew=o=>o.added&&(today-new Date(o.added+"T12:00:00"))<14*864e5;
 const tagNew=o=>isNew(o)?` <span class="tag new">New</span>`:"";
-function match(o,t){return !t||JSON.stringify(o).toLowerCase().includes(t)}
+const SKIP=new Set(["url","src","img","thumb","href","file","size","folder","setUrl","preview","added","start","end","track","theme","tagline"]),SYN={kss:"waveform",ksslive:"waveform",kush:"kush",tee:"shirt",tshirt:"shirt"},HAY=new WeakMap();
+const norm=s=>String(s).toLowerCase().replace(/&/g," and ").replace(/[^a-z0-9]+/g," ").trim();
+function collect(o,a){if(o==null)return a;if(typeof o==="string"){if(!/^(https?:|t\/)/.test(o))a.push(norm(o))}else if(Array.isArray(o))o.forEach(x=>collect(x,a));else if(typeof o==="object")for(const k in o)if(!SKIP.has(k))collect(o[k],a);return a}
+function words(o){let w=HAY.get(o);if(!w){w=collect(o,[]).join(" ").split(" ").filter(Boolean);HAY.set(o,w)}return w}
+function variants(t){const v=new Set([t]);if(t.length>3){v.add(t.replace(/ies$/,"y"));v.add(t.replace(/ies$/,"ie"));v.add(t.replace(/s$/,""));v.add(t.replace(/y$/,""))}return[...v].filter(x=>x.length>1||x===t)}
+function match(o,q){if(!q)return true;const w=words(o);return norm(q).split(" ").filter(Boolean).every(t=>{t=SYN[t]||t;return variants(t).some(v=>w.some(x=>x.startsWith(v)||(v.length>=3&&x.includes(v))))})}
 function fmt(d){return d.toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"})}
 function card(p){return `<article class="card"><div class="pic"><img src="${esc(p.images[0].src)}" alt="${esc(p.name)}, ${esc(p.images[0].view)}"></div>
   <div class="cb"><h3>${esc(p.name)}${tagNew(p)}</h3><div class="sub">${esc(p.dose)}</div>${p.desc?`<div class="desc"><p>${esc(p.desc)}</p><button class="cp" type="button" data-t="${esc(p.desc)}">Copy description</button></div>`:""}
@@ -190,21 +196,27 @@ function snow(){if(matchMedia("(prefers-reduced-motion: reduce)").matches)return
 function renderTop(){const f=D.feature;theme();try{const ms=$("mystore");ms.value=localStorage.getItem("srg_store")||"";ms.addEventListener("change",()=>{try{localStorage.setItem("srg_store",ms.value.trim())}catch(_){}})}catch(_){}
  if(D.updated)$("upd").textContent="Updated "+new Date(D.updated+"T12:00:00").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"});
  if(f){$("g-now").innerHTML=`<div class="feat"><div class="fp"><img src="${esc(f.img)}" alt="${esc(f.title)}"></div><div class="fb"><div class="kick">${esc(f.kicker)}</div><h2>${esc(f.title)}</h2><p>${esc(f.desc)}</p><div class="ctas">${f.ctas.map(c=>`<a class="${c.alt?"dlq":"dl"}" href="${esc(c.href)}"${c.ext?' target="_blank" rel="noopener"':""}>${c.alt?ICON:""}${esc(c.label)}</a>`).join("")}</div>${f.also&&f.also.length?`<div><div class="kick" style="color:var(--mut)">Also this season</div><div class="also">${f.also.map(a=>`<a href="${esc(a.href)}"><img src="${esc(a.img)}" alt="">${esc(a.name)}</a>`).join("")}</div></div>`:""}</div></div>`}
- const c=D.calendar;if(!c)return;$("cal-h").textContent=c.title;$("cal-how").innerHTML=c.how.map(s=>`<li>${esc(s)}</li>`).join("");
+ cal()}
+function cal(){const c=D.calendar;if(!c)return;$("cal-h").textContent=c.title;$("cal-how").innerHTML=c.how.map(s=>`<li>${esc(s)}</li>`).join("");
  let m="",out="";
- for(const e of c.items){const st=new Date(e.start+"T12:00:00"),en=new Date(e.end+"T23:59:00"),ready=new Date(st.getTime()-30*864e5);
+ const evs=c.items.filter(e=>match(e,Q));if(!evs.length){$("g-cal").innerHTML=`<p class="empty">No matches.</p>`;return}
+ for(const e of evs){const st=new Date(e.start+"T12:00:00"),en=new Date(e.end+"T23:59:00"),ready=new Date(st.getTime()-30*864e5);
   if(e.month!==m){m=e.month;out+=`<div class="mon">${esc(m)}</div>`}
   let status;if(en<today)status="Ended";else if(e.files&&e.files.length)status=`<b style="color:var(--ink)">Signs ready</b>`;else if(e.type==="Buyer deal")status="Order through your rep or Waveform";else if(today<ready)status=`Signs post by ${fmt(ready)}`;else status="Signs coming soon";
   if(e.link&&en>=today)status+=`<div><a class="dlq" href="${esc(e.link.url)}" target="_blank" rel="noopener">${esc(e.link.label)}</a></div>`;
   out+=`<article class="ev"><div class="dt">${esc(e.dates)}${e.preview&&en>=today?`<a class="evp" href="${esc(e.files[0].url)}" target="_blank" rel="noopener"><img src="${esc(e.preview)}" alt="${esc(e.name)} sign preview" loading="lazy"></a>`:""}</div><div><h3>${esc(e.name)}</h3><div class="off">${esc(e.offer)}</div>${e.note?`<div class="nt">${esc(e.note)}</div>`:""}<div class="ty">${esc(e.type)}</div></div><div class="st">${status}</div>${e.files&&e.files.length&&en>=today?`<div class="evf">${files(e.files)}${e.folder?allBtn(e.folder,"Get all "+esc(e.name)+" files"):""}</div>`:""}</article>`}
  $("g-cal").innerHTML=out}
-function render(){const t=$("q").value.trim().toLowerCase();
- renderMenu(t);
+function render(){const t=Q=$("q").value.trim();
+ renderMenu(t);cal();
  $("g-promos").innerHTML=D.promos.filter(p=>match(p,t)).map(p=>`<article class="card"><div class="pic tall"><img src="${esc(p.img)}" alt="${esc(p.name)} sign"></div><div class="cb"><div><span class="tag">${esc(p.when)}</span>${tagNew(p)}</div><h3>${esc(p.name)}</h3><div class="sub">${esc(p.desc)}</div>${files(p.files)}${p.link?`<a class="dl set" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.cta)}</a>`:""}${allBtn(p.folder,"Get all files")}</div></article>`).join("")||`<p class="empty">No matches.</p>`;
  const b=D.brand;
  $("g-logos").innerHTML=(t&&!D.logos.some(p=>match(p,t))?"":`<article class="card"><div class="lg">${D.logos.map(p=>`<div class="${p.dark?"dk":""}"><img src="${esc(p.img)}" alt="${esc(p.name)}"></div>`).join("")}</div><div class="cb"><h3>Logos</h3><div class="sub">Four versions of the Big Pete's logo. Use the white one on dark backgrounds.</div><details class="xp"${t?" open":""}><summary>Show logo files</summary>${files(D.logos.flatMap(p=>p.files.map(f=>({...f,name:(p.short||p.name)+(f.fmt.startsWith("AI")?" (vector)":""),thumb:p.img,dk:p.dark}))))}</details></div></article>`)+(b&&!t?`<article class="card"><div class="pic pad tall"><img src="${esc(b.img)}" alt="Big Pete's brand sheet"></div><div class="cb"><h3>Brand guide</h3><div class="sub">Logos, brand and flavor colors, fonts and pattern on one page. Tagline: “${esc(b.tagline)}”</div>${files([b.file])}</div></article>`:"");
  $("g-training").innerHTML=D.training.filter(p=>match(p,t)).map(p=>`<article class="card">${p.img?`<div class="pic wide ${p.fit==='cover'?'cov':''}"><img src="${esc(p.img)}" alt="${esc(p.alt)}"></div>`:""}<div class="cb"><h3>${esc(p.name)}</h3><div class="sub">${esc(p.desc)}</div>${p.link?`<a class="dl set" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.cta)}</a><span class="sub">${esc(p.link.replace("https://www.",""))}</span>`:""}${files(p.files)}</div></article>`).join("")||`<p class="empty">No matches.</p>`;
  $("g-buyers").innerHTML=D.buyers.filter(p=>match(p,t)).map(p=>`<article class="card"><div class="pic pad"><img src="${esc(p.img)}" alt="${esc(p.name)}"></div><div class="cb"><h3>${esc(p.name)}</h3><div class="sub">${esc(p.desc)}</div>${p.link?`<a class="dl set" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.cta)}</a>`:""}${files(p.files)}</div></article>`).join("")||`<p class="empty">No matches.</p>`;
+ $("now").hidden=!!t&&!(D.feature&&match(D.feature,t));
+ let n=t&&!$("now").hidden?1:0;
+ for(const id of ["calendar","promos","training","buyers","logos","menu"]){const sc=$(id),k=sc.querySelectorAll(".card,.ev").length;sc.hidden=!!t&&!k;if(t)n+=k}
+ const rs=$("rs");rs.hidden=!t;if(t)rs.innerHTML=`<b>${n} result${n===1?"":"s"}</b> for “${esc(t)}” <button type="button" id="rsx">Clear search</button>`+(n?"":`<div class="nt">Try a product name, a flavor, or a word like “signs”, “price” or “training”.</div>`);
 }
 function copy(t,b,label){const ok=()=>{b.dataset.l=b.dataset.l||b.innerHTML;if(label)b.textContent="Copied";else b.querySelector("span").lastChild.textContent="Copied";setTimeout(()=>b.innerHTML=b.dataset.l,1400)};try{navigator.clipboard.writeText(t).then(ok,()=>{fallback(t);ok()})}catch(x){fallback(t);ok()}}
 function fallback(t){const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();try{document.execCommand("copy")}catch(x){}a.remove()}
@@ -215,7 +227,8 @@ document.addEventListener("click",e=>{
  const cp=e.target.closest(".cp");if(cp){copy(cp.dataset.t,cp,true);return}
  const sw=e.target.closest(".sw button");if(sw){copy(sw.dataset.hex,sw,false)}
 });
-$("q").addEventListener("input",()=>D&&render());
+let had=false;$("q").addEventListener("input",()=>{if(!D)return;const has=!!$("q").value.trim();render();if(has&&!had)$("rs").scrollIntoView({behavior:"smooth",block:"start"});had=has});
+document.addEventListener("click",e=>{if(e.target.id==="rsx"){$("q").value="";$("q").dispatchEvent(new Event("input"));$("q").focus()}});
 fetch("store.json").then(r=>r.json()).then(d=>{D=d;renderTop();render()}).catch(()=>{$("panel").textContent="Could not load resources."});
 }
 </script>
