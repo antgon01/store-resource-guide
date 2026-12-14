@@ -55,9 +55,9 @@ header{background:var(--olive);color:#fff;border-bottom:4px solid var(--lime)}
 .bar a{flex:none;text-decoration:none;color:var(--ink);font:600 18px "Barlow Semi Condensed",sans-serif;padding:8px 14px;border-radius:20px}
 .bar a:hover{background:var(--soft)}
 .bar input{margin-left:auto;flex:0 1 260px;height:40px;border:1px solid var(--line);border-radius:20px;padding:0 16px;font-size:16px;background:var(--card)}
-@media(max-width:700px){.bar input{display:none}.bar .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:2px;-webkit-overflow-scrolling:touch}.bar .wrap::-webkit-scrollbar{display:none}.bar a{font-size:16px;padding:6px 10px}}
+.lk{display:contents}@media(max-width:700px){.bar .wrap{flex-direction:column-reverse;align-items:stretch;overflow:visible;gap:4px;padding-top:6px;padding-bottom:6px}.bar input{margin:0;flex:none;width:100%;height:42px;box-sizing:border-box}.lk{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.lk::-webkit-scrollbar{display:none}.bar a{font-size:16px;padding:6px 10px}}
 </style>
-<nav class="bar" aria-label="Sections"><div class="wrap"><a href="#now">What's new</a><a href="#calendar">Promo calendar</a><a href="#promos">Signs</a><a href="#training">Training</a><a href="#buyers">For buyers</a><a href="#logos">Logos</a><a href="#menu">Menu images</a><input id="q" type="search" placeholder="Search" aria-label="Search resources"></div></nav>
+<nav class="bar" aria-label="Sections"><div class="wrap"><div class="lk"><a href="#now">What's new</a><a href="#calendar">Promo calendar</a><a href="#promos">Signs</a><a href="#training">Training</a><a href="#buyers">For buyers</a><a href="#logos">Logos</a><a href="#menu">Menu images</a></div><input id="q" type="search" placeholder="Search" aria-label="Search resources"></div></nav>
 <div class="wrap" id="rs" role="status" hidden></div>
 
 <style>
