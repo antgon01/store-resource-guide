@@ -1,0 +1,1521 @@
+{
+ "products": [
+  {
+   "line": "Crispy Treats",
+   "name": "Fruity Crispy Marshmallow Treat",
+   "dose": "100mg THC · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Crispy_Fruity_100mg_Indica_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Crispy_Fruity_100mg_Indica_02-Product.webp"
+    },
+    {
+     "view": "Detail",
+     "src": "t/m_BigPetes_Crispy_Fruity_100mg_Indica_03-Detail.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1zvULeElgQ1mjjKegsVqoBVpVd0fEnC3f",
+     "file": "BigPetes_Crispy_Fruity_100mg_Indica_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1U-OMiv1zMp7Dh-e-sSR0ubNkdBHGj-qu",
+     "file": "BigPetes_Crispy_Fruity_100mg_Indica_02-Product_1200.jpg"
+    },
+    {
+     "name": "Third image (detail)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=19kDl9gR4dHWBCi5OOcFO24wNu156yMfA",
+     "file": "BigPetes_Crispy_Fruity_100mg_Indica_03-Detail_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1dGPW_vS4SUrbXScs3nxyqXqFAGHOM8Sp",
+   "desc": "Fruity cereal and gooey marshmallow, made with Big Pete's cannabutter. One 100mg bar, pre-cut into 10 pieces of 10mg each, so it's easy to share or take it slow."
+  },
+  {
+   "line": "Crispy Treats",
+   "name": "Original Crispy Marshmallow Treat",
+   "dose": "100mg THC · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Crispy_Original_100mg_Indica_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Crispy_Original_100mg_Indica_02-Product.webp"
+    },
+    {
+     "view": "Detail",
+     "src": "t/m_BigPetes_Crispy_Original_100mg_Indica_03-Detail.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=16_iBh6uJLAhlcSbZ17mqkwofnqcQz67C",
+     "file": "BigPetes_Crispy_Original_100mg_Indica_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1yS0jubZb2r4JN4IaHCj-6RtEwsHdXv8u",
+     "file": "BigPetes_Crispy_Original_100mg_Indica_02-Product_1200.jpg"
+    },
+    {
+     "name": "Third image (detail)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1_EovgyHOnGdKGMJ0QoxzKc6UFbZAUwxz",
+     "file": "BigPetes_Crispy_Original_100mg_Indica_03-Detail_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1dGPW_vS4SUrbXScs3nxyqXqFAGHOM8Sp",
+   "desc": "Our award-winning classic: crispy rice and marshmallow, made with Big Pete's cannabutter. One 100mg bar, pre-cut into 10 pieces of 10mg each."
+  },
+  {
+   "line": "Crispy Treats",
+   "name": "Birthday Cake Crispy Marshmallow Treat",
+   "dose": "100mg THC · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Crispy_BirthdayCake_100mg_Indica_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Crispy_BirthdayCake_100mg_Indica_02-Product.webp"
+    },
+    {
+     "view": "Detail",
+     "src": "t/m_BigPetes_Crispy_BirthdayCake_100mg_Indica_03-Detail.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1XHZnmzCJrJZ41GRlPvCqahhCp65AbPmr",
+     "file": "BigPetes_Crispy_BirthdayCake_100mg_Indica_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1y_Lm6LtLbMwa9pQzjlvfWPZJ93U5nA30",
+     "file": "BigPetes_Crispy_BirthdayCake_100mg_Indica_02-Product_1200.jpg"
+    },
+    {
+     "name": "Third image (detail)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1OdvTXZmyFFMK2pmI8PtmdD8KX-T-N48a",
+     "file": "BigPetes_Crispy_BirthdayCake_100mg_Indica_03-Detail_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1dGPW_vS4SUrbXScs3nxyqXqFAGHOM8Sp",
+   "desc": "Crispy rice and marshmallow loaded with confetti sprinkles and a hint of almond, made with Big Pete's cannabutter. One 100mg bar, pre-cut into 10 pieces of 10mg each."
+  },
+  {
+   "line": "Crispy Treats",
+   "name": "Chocolate Crispy Marshmallow Treat",
+   "dose": "100mg THC · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Crispy_Chocolate_100mg_Indica_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Crispy_Chocolate_100mg_Indica_02-Product.webp"
+    },
+    {
+     "view": "Detail",
+     "src": "t/m_BigPetes_Crispy_Chocolate_100mg_Indica_03-Detail.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1MGASdlljm6YLYIfj4CZtJjrk18fiNrHg",
+     "file": "BigPetes_Crispy_Chocolate_100mg_Indica_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1LSYLIDaLHOSzGsqI2Oj7bbYSdBv292RZ",
+     "file": "BigPetes_Crispy_Chocolate_100mg_Indica_02-Product_1200.jpg"
+    },
+    {
+     "name": "Third image (detail)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1y7U3QH6HlMBnDXnExksWfakvGwTfS4ld",
+     "file": "BigPetes_Crispy_Chocolate_100mg_Indica_03-Detail_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1dGPW_vS4SUrbXScs3nxyqXqFAGHOM8Sp",
+   "desc": "Crispy rice and marshmallow with a chocolate drizzle and chocolate chips, made with Big Pete's cannabutter. One 100mg bar, pre-cut into 10 pieces of 10mg each."
+  },
+  {
+   "line": "Crispy Treats",
+   "name": "Holiday Maple Caramel Crispy Treat",
+   "dose": "100mg THC · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Crispy_HolidayMapleCaramel_100mg_Indica_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Crispy_HolidayMapleCaramel_100mg_Indica_02-Product.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=14StLhyUF9wgTdkgNK77HvTyaSasbKwsz",
+     "file": "BigPetes_Crispy_HolidayMapleCaramel_100mg_Indica_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1OylnPZ1tAZ8oZoAtcwR_bd7zARX6WdVk",
+     "file": "BigPetes_Crispy_HolidayMapleCaramel_100mg_Indica_02-Product_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1dGPW_vS4SUrbXScs3nxyqXqFAGHOM8Sp",
+   "desc": "Limited holiday release. Crispy rice and marshmallow with maple caramel, made with Big Pete's cannabutter. One 100mg bar, pre-cut into 10 pieces of 10mg each. While supplies last."
+  },
+  {
+   "line": "Cookies",
+   "name": "Chocolate Chip Cookie, 10mg Single",
+   "dose": "10mg THC · single cookie · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Cookie_ChocolateChip_10mg-Single_Indica_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Cookie_ChocolateChip_02-Product.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=12olU_4E3lKUgdWAgVASc_JSdFyrb73Zw",
+     "file": "BigPetes_Cookie_ChocolateChip_10mg-Single_Indica_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1noCc3Sg0Xva0I2sRAkO0-_p3h6XREMAQ",
+     "file": "BigPetes_Cookie_ChocolateChip_02-Product_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1zkBNpghT34Ukuy-U0yiIZjbL_j_spi8F",
+   "desc": "The timeless favorite: semi-sweet chocolate chips in a buttery vanilla cookie, made with Big Pete's cannabutter. One 10mg cookie, an easy single serving."
+  },
+  {
+   "line": "Cookies",
+   "name": "Peanut Butter Cookie, 10mg Single",
+   "dose": "10mg THC · single cookie · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Cookie_PeanutButter_10mg-Single_Indica_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Cookie_PeanutButter_02-Product.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1rp0gLMgrLsYrAj1Em_UMIQVI7g69ShGb",
+     "file": "BigPetes_Cookie_PeanutButter_10mg-Single_Indica_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=16Z73AT5pqGJsfrEy6YdemJZGc0Mto61R",
+     "file": "BigPetes_Cookie_PeanutButter_02-Product_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1zkBNpghT34Ukuy-U0yiIZjbL_j_spi8F",
+   "desc": "A homemade-style peanut butter cookie with generous peanut butter chunks, made with Big Pete's cannabutter. One 10mg cookie, an easy single serving."
+  },
+  {
+   "line": "Cookies",
+   "name": "Chocolate Chip Cookie, 100mg Extra-Strength",
+   "dose": "100mg THC · extra-strength · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Cookie_ChocolateChip_100mg-ExtraStrength_Indica_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Cookie_ChocolateChip_02-Product.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1LdW0DxHo_IUQ5IxwdTbS9ClhB3qzp8f4",
+     "file": "BigPetes_Cookie_ChocolateChip_100mg-ExtraStrength_Indica_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1noCc3Sg0Xva0I2sRAkO0-_p3h6XREMAQ",
+     "file": "BigPetes_Cookie_ChocolateChip_02-Product_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1zkBNpghT34Ukuy-U0yiIZjbL_j_spi8F",
+   "desc": "Our classic chocolate chip cookie in an extra-strength size, made with Big Pete's cannabutter. One 100mg cookie. For experienced consumers."
+  },
+  {
+   "line": "Cookies",
+   "name": "Peanut Butter Cookie, 100mg Extra-Strength",
+   "dose": "100mg THC · extra-strength · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Cookie_PeanutButter_100mg-ExtraStrength_Indica_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Cookie_PeanutButter_02-Product.webp"
+    },
+    {
+     "view": "Display",
+     "src": "t/m_BigPetes_Cookie_PeanutButter_100mg-ExtraStrength_Indica_03-Display.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1SDNHYV7p36r6B_YLanCZzwTasmsqiMzL",
+     "file": "BigPetes_Cookie_PeanutButter_100mg-ExtraStrength_Indica_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=16Z73AT5pqGJsfrEy6YdemJZGc0Mto61R",
+     "file": "BigPetes_Cookie_PeanutButter_02-Product_1200.jpg"
+    },
+    {
+     "name": "Third image (display box)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1Qut6CQB0w2oKTOcODUl6cxuKKGIOQiVw",
+     "file": "BigPetes_Cookie_PeanutButter_100mg-ExtraStrength_Indica_03-Display_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1zkBNpghT34Ukuy-U0yiIZjbL_j_spi8F",
+   "desc": "Our homemade-style peanut butter cookie in an extra-strength size, made with Big Pete's cannabutter. One 100mg cookie. For experienced consumers."
+  },
+  {
+   "line": "Cookies",
+   "name": "TYSON 2.0 Oatmeal Chocolate Chip, 100mg",
+   "dose": "100mg THC · extra-strength · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Cookie_TysonOatmealChocChip_100mg-ExtraStrength_Indica_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Cookie_TysonOatmealChocChip_100mg-ExtraStrength_Indica_02-Product.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1Cwt_Z2UB-YIN1lSMQhKLpnBzGsWdC_mO",
+     "file": "BigPetes_Cookie_TysonOatmealChocChip_100mg-ExtraStrength_Indica_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1S6s07PvMvb8cyFHLcizw3Y2xYuVhWdjT",
+     "file": "BigPetes_Cookie_TysonOatmealChocChip_100mg-ExtraStrength_Indica_02-Product_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1zkBNpghT34Ukuy-U0yiIZjbL_j_spi8F",
+   "desc": "TYSON 2.0 x Big Pete's: oatmeal and chocolate chips in a hearty extra-strength cookie, made with Big Pete's cannabutter. One 100mg cookie. For experienced consumers."
+  },
+  {
+   "line": "Cookies",
+   "name": "Chocolate Chip Cookies, 10 Pack",
+   "dose": "100mg THC · 10 x 10mg · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Cookie_ChocolateChip_100mg-10Pack_Indica_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Cookie_ChocolateChip_02-Product.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1mk0zZteBZmVjGyAUOoheGPof-UbcvZO6",
+     "file": "BigPetes_Cookie_ChocolateChip_100mg-10Pack_Indica_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1noCc3Sg0Xva0I2sRAkO0-_p3h6XREMAQ",
+     "file": "BigPetes_Cookie_ChocolateChip_02-Product_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1zkBNpghT34Ukuy-U0yiIZjbL_j_spi8F",
+   "desc": "Chocolate chip cookies, made with Big Pete's cannabutter. 10 cookies of 10mg each, 100mg per pack. Indica."
+  },
+  {
+   "line": "Cookies",
+   "name": "Chocolate Chip Cookies, 10 Pack",
+   "dose": "100mg THC · 10 x 10mg · Sativa",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Cookie_ChocolateChip_100mg-10Pack_Sativa_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Cookie_ChocolateChip_02-Product.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=18nXh7FXEZRfF57oNs6edyyjg9lD4HMEE",
+     "file": "BigPetes_Cookie_ChocolateChip_100mg-10Pack_Sativa_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1noCc3Sg0Xva0I2sRAkO0-_p3h6XREMAQ",
+     "file": "BigPetes_Cookie_ChocolateChip_02-Product_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1zkBNpghT34Ukuy-U0yiIZjbL_j_spi8F",
+   "desc": "Chocolate chip cookies, made with Big Pete's cannabutter. 10 cookies of 10mg each, 100mg per pack. Sativa."
+  },
+  {
+   "line": "Cookies",
+   "name": "Peanut Butter Cookies, 10 Pack",
+   "dose": "100mg THC · 10 x 10mg · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Cookie_PeanutButter_100mg-10Pack_Indica_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Cookie_PeanutButter_02-Product.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1JbK4ODAWjRFTsrkZZMn63oYN0QUc5tgS",
+     "file": "BigPetes_Cookie_PeanutButter_100mg-10Pack_Indica_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=16Z73AT5pqGJsfrEy6YdemJZGc0Mto61R",
+     "file": "BigPetes_Cookie_PeanutButter_02-Product_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1zkBNpghT34Ukuy-U0yiIZjbL_j_spi8F",
+   "desc": "Peanut butter cookies, made with Big Pete's cannabutter. 10 cookies of 10mg each, 100mg per pack. Indica."
+  },
+  {
+   "line": "Cookies",
+   "name": "Peanut Butter Cookies, 10 Pack",
+   "dose": "100mg THC · 10 x 10mg · Sativa",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Cookie_PeanutButter_100mg-10Pack_Sativa_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Cookie_PeanutButter_02-Product.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1ttJb8ASZVs6neJlVVnUoDpYHho0JI0Eo",
+     "file": "BigPetes_Cookie_PeanutButter_100mg-10Pack_Sativa_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=16Z73AT5pqGJsfrEy6YdemJZGc0Mto61R",
+     "file": "BigPetes_Cookie_PeanutButter_02-Product_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1zkBNpghT34Ukuy-U0yiIZjbL_j_spi8F",
+   "desc": "Peanut butter cookies, made with Big Pete's cannabutter. 10 cookies of 10mg each, 100mg per pack. Sativa."
+  },
+  {
+   "line": "Cookies",
+   "name": "Double Chocolate Cookies, 10 Pack",
+   "dose": "100mg THC · 10 x 10mg · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Cookie_DoubleChocolate_100mg-10Pack_Indica_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Cookie_DoubleChocolate_100mg-10Pack_Indica_02-Product.webp"
+    },
+    {
+     "view": "Detail",
+     "src": "t/m_BigPetes_Cookie_DoubleChocolate_100mg-10Pack_Indica_03-Detail.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1SAxsAVb5LFO6ryTDM1WPU0wG9neqyak4",
+     "file": "BigPetes_Cookie_DoubleChocolate_100mg-10Pack_Indica_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1QypXh9V-Dk5Uw8veBf9lVw0mXY4NWhMa",
+     "file": "BigPetes_Cookie_DoubleChocolate_100mg-10Pack_Indica_02-Product_1200.jpg"
+    },
+    {
+     "name": "Detail image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1ugRBFs9bk0KxkAQnvHFxEdASsUlh1zy4",
+     "file": "BigPetes_Cookie_DoubleChocolate_100mg-10Pack_Indica_03-Detail_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1zkBNpghT34Ukuy-U0yiIZjbL_j_spi8F",
+   "desc": "Rich double chocolate cookies, made with Big Pete's cannabutter. 10 cookies of 10mg each, 100mg per pack."
+  },
+  {
+   "line": "Cookies",
+   "name": "Insane Churro Cookies, 10 Pack",
+   "dose": "100mg THC · 10 x 10mg · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Cookie_InsaneChurro_100mg-10Pack_Indica_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Cookie_InsaneChurro_100mg-10Pack_Indica_02-Product.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1rCqdRk5o43zRwi91jT96TmQiMEtkdsQs",
+     "file": "BigPetes_Cookie_InsaneChurro_100mg-10Pack_Indica_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1wwHQ1kJQf8TClDR4cM4uYlHJ-NCa9D4g",
+     "file": "BigPetes_Cookie_InsaneChurro_100mg-10Pack_Indica_02-Product_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1zkBNpghT34Ukuy-U0yiIZjbL_j_spi8F",
+   "desc": "Buttery, cinnamon-sugar churro-inspired cookies, made with Big Pete's cannabutter. 10 cookies of 10mg each, 100mg per pack."
+  },
+  {
+   "line": "Cookies",
+   "name": "Cinnamon & Sugar Cookies, 10 Pack",
+   "dose": "100mg THC · 10 x 10mg · Sativa",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Cookie_CinnamonSugar_100mg-10Pack_Sativa_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Cookie_CinnamonSugar_02-Product.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1D1tVCWbYKT3WwKmAKnqgd__upPC2I5IH",
+     "file": "BigPetes_Cookie_CinnamonSugar_100mg-10Pack_Sativa_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1KsZ_x4FwoI3jexgGz2_7wxd9s0MsQOq-",
+     "file": "BigPetes_Cookie_CinnamonSugar_02-Product_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1zkBNpghT34Ukuy-U0yiIZjbL_j_spi8F",
+   "desc": "Soft, buttery cookies rolled in cinnamon and sugar, made with Big Pete's cannabutter. 10 cookies of 10mg each, 100mg per pack. Sativa."
+  },
+  {
+   "line": "Cookies",
+   "name": "Sleepytime Chocolate Chip Cookies with CBN, 10 Pack",
+   "dose": "100mg THC + 50mg CBN · 10 x (10mg THC + 5mg CBN) · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Cookie_SleepytimeChocolateChip_100mg-50mgCBN-10Pack_Indica_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Cookie_ChocolateChip_02-Product.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=17dC9jcXlwBzLAQjvkwWeBmeMLX728vyK",
+     "file": "BigPetes_Cookie_SleepytimeChocolateChip_100mg-50mgCBN-10Pack_Indica_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1noCc3Sg0Xva0I2sRAkO0-_p3h6XREMAQ",
+     "file": "BigPetes_Cookie_ChocolateChip_02-Product_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1zkBNpghT34Ukuy-U0yiIZjbL_j_spi8F",
+   "desc": "Our classic chocolate chip cookie with CBN added, made with Big Pete's cannabutter for nighttime. 10 cookies of 10mg THC and 5mg CBN each, 100mg THC and 50mg CBN per pack. Indica."
+  },
+  {
+   "line": "Gummies",
+   "name": "Strawberry & Watermelon Live Rosin Gummies",
+   "dose": "100mg THC · 10 x 10mg · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Gummies_StrawberryWatermelon_100mg-10Pack_Indica_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Gummies_StrawberryWatermelon_100mg-10Pack_Indica_02-Product.webp"
+    },
+    {
+     "view": "Lifestyle",
+     "src": "t/m_BigPetes_Gummies_03-Lifestyle.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1tvs9TZ9rLTTRZYlGBPaB-7RV_YYe2TTS",
+     "file": "BigPetes_Gummies_StrawberryWatermelon_100mg-10Pack_Indica_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1FRFpDRAlQbT6TFtbMg6PaWK_OXkgjG0M",
+     "file": "BigPetes_Gummies_StrawberryWatermelon_100mg-10Pack_Indica_02-Product_1200.jpg"
+    },
+    {
+     "name": "Third image (lifestyle)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1HVF5btv-M_4CzsYa6_IqeMtqak2cCUTa",
+     "file": "BigPetes_Gummies_03-Lifestyle_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/12alEADxbe_Q99HSvFUu0YsBhNpvzFrYO",
+   "desc": "Fresh strawberry and juicy watermelon. Fast-acting live rosin gummies made with real fruit juice, 1g of sugar per piece, vegan and gluten-free. 10 gummies of 10mg each. Indica."
+  },
+  {
+   "line": "Gummies",
+   "name": "Pineapple & Guava Live Rosin Gummies",
+   "dose": "100mg THC · 10 x 10mg · Sativa",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Gummies_PineappleGuava_100mg-10Pack_Sativa_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Gummies_PineappleGuava_100mg-10Pack_Sativa_02-Product.webp"
+    },
+    {
+     "view": "Lifestyle",
+     "src": "t/m_BigPetes_Gummies_03-Lifestyle.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1eeLMufS49v0gY6014xXBNr3f-Y6al9S6",
+     "file": "BigPetes_Gummies_PineappleGuava_100mg-10Pack_Sativa_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1rJxtNUs5L0Q5ZqgkgMb-XINgL5Olu86X",
+     "file": "BigPetes_Gummies_PineappleGuava_100mg-10Pack_Sativa_02-Product_1200.jpg"
+    },
+    {
+     "name": "Third image (lifestyle)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1HVF5btv-M_4CzsYa6_IqeMtqak2cCUTa",
+     "file": "BigPetes_Gummies_03-Lifestyle_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/12alEADxbe_Q99HSvFUu0YsBhNpvzFrYO",
+   "desc": "Tropical pineapple and guava. Fast-acting live rosin gummies made with real fruit juice, 1g of sugar per piece, vegan and gluten-free. 10 gummies of 10mg each. Sativa."
+  },
+  {
+   "line": "Gummies",
+   "name": "Sleepytime Cherries & Berries Live Rosin Gummies",
+   "dose": "100mg THC + 50mg CBN · 10 x 10mg · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Gummies_CherriesBerries_100mg-50mgCBN-10Pack_Indica_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Gummies_CherriesBerries_100mg-50mgCBN-10Pack_Indica_02-Product.webp"
+    },
+    {
+     "view": "Lifestyle",
+     "src": "t/m_BigPetes_Gummies_03-Lifestyle.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1BAk8xjPWFC9KK_5pSi_V3PD6znjdl4NA",
+     "file": "BigPetes_Gummies_CherriesBerries_100mg-50mgCBN-10Pack_Indica_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1oUaUZuvRcg56F7Bm4d6QdwebYkKUXB4i",
+     "file": "BigPetes_Gummies_CherriesBerries_100mg-50mgCBN-10Pack_Indica_02-Product_1200.jpg"
+    },
+    {
+     "name": "Third image (lifestyle)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1HVF5btv-M_4CzsYa6_IqeMtqak2cCUTa",
+     "file": "BigPetes_Gummies_03-Lifestyle_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/12alEADxbe_Q99HSvFUu0YsBhNpvzFrYO",
+   "desc": "Sweet cherries and mixed berries. Fast-acting live rosin gummies blended with THC and CBN, made with real fruit juice, 1g of sugar per piece, vegan and gluten-free. 10 gummies of 10mg THC and 5mg CBN each. Indica."
+  },
+  {
+   "line": "Sour Belts",
+   "name": "Sour Blue Raspberry Gummy Belts",
+   "dose": "100mg THC · 2 belts · Sativa",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_SourBelts_BlueRaspberry_100mg-2Pack_Sativa_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_SourBelts_BlueRaspberry_100mg-2Pack_Sativa_02-Product.webp"
+    },
+    {
+     "view": "Lifestyle",
+     "src": "t/m_BigPetes_SourBelts_BlueRaspberry_100mg-2Pack_Sativa_03-Lifestyle.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1XPsxIFWh6_EfuxmJSoIHzCJiVu6eF0ER",
+     "file": "BigPetes_SourBelts_BlueRaspberry_100mg-2Pack_Sativa_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1TZNRljZii7-0BPB74WRMxrCCdPImQzVz",
+     "file": "BigPetes_SourBelts_BlueRaspberry_100mg-2Pack_Sativa_02-Product_1200.jpg"
+    },
+    {
+     "name": "Third image (lifestyle)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=15U2Bo6sg192PIjeeYhhcxLv17GfX75ft",
+     "file": "BigPetes_SourBelts_BlueRaspberry_100mg-2Pack_Sativa_03-Lifestyle_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1Yo_S-Z81Qbvw1mtflUwQb2uoALILGcnS",
+   "desc": "Tangy sour blue raspberry. Fast-acting live rosin gummy belts: two 50mg belts per bag, each scored into five 10mg segments for easy dosing. Sativa."
+  },
+  {
+   "line": "Sour Belts",
+   "name": "Sour Watermelon Gummy Belts",
+   "dose": "100mg THC · 2 belts · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_SourBelts_Watermelon_100mg-2Pack_Indica_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_SourBelts_Watermelon_100mg-2Pack_Indica_02-Product.webp"
+    },
+    {
+     "view": "Lifestyle",
+     "src": "t/m_BigPetes_SourBelts_Watermelon_100mg-2Pack_Indica_03-Lifestyle.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1iJ93REsiJA9Y67bkPuWbxqQiF-J-rCXp",
+     "file": "BigPetes_SourBelts_Watermelon_100mg-2Pack_Indica_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1cQJyFND4ojCXsVVGgJVq_9yjvF-X_Aob",
+     "file": "BigPetes_SourBelts_Watermelon_100mg-2Pack_Indica_02-Product_1200.jpg"
+    },
+    {
+     "name": "Third image (lifestyle)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1vp8FSbBUnA7Gkkqza_nPHR86-JG5Mn0-",
+     "file": "BigPetes_SourBelts_Watermelon_100mg-2Pack_Indica_03-Lifestyle_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1Yo_S-Z81Qbvw1mtflUwQb2uoALILGcnS",
+   "desc": "Juicy sour watermelon. Fast-acting live rosin gummy belts: two 50mg belts per bag, each scored into five 10mg segments for easy dosing. Indica."
+  },
+  {
+   "line": "Cannabutter",
+   "name": "Cannabutter, 1000mg Sativa",
+   "dose": "1000mg THC per 4 oz jar · about 10mg per 1/4 tsp · Sativa",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Cannabutter_Sativa_1000mg_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Cannabutter_Sativa_02-Product.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1Bx2h4G5nS8Qz_PiuDD26TXg__-R1VezP",
+     "file": "BigPetes_Cannabutter_Sativa_1000mg_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1-YK_8xO5HXycQEpQa3pUiWhxy8GEdE_f",
+     "file": "BigPetes_Cannabutter_Sativa_02-Product_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1ZlxTzXjxQ69ly8G5yJOeDG88FCnX247f",
+   "desc": "Full-spectrum cannabutter made with Santa Cruz-grown cannabis and grade AA butter, slow cooked for consistent potency. 1000mg THC per 4 oz jar, about 10mg per 1/4 teaspoon. Use it in baking, on toast or in any recipe that calls for butter. Sativa."
+  },
+  {
+   "line": "Cannabutter",
+   "name": "Cannabutter, 1000mg Indica",
+   "dose": "1000mg THC per 4 oz jar · about 10mg per 1/4 tsp · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Cannabutter_Indica_1000mg_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Cannabutter_Indica_02-Product.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1Gz9_M7FDB-aDweVXNn0ewts4XVjMrrJh",
+     "file": "BigPetes_Cannabutter_Indica_1000mg_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1q9n-3s74cdke0Mjkk0ej6-E9vjSeIRt0",
+     "file": "BigPetes_Cannabutter_Indica_02-Product_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1ZlxTzXjxQ69ly8G5yJOeDG88FCnX247f",
+   "desc": "Full-spectrum cannabutter made with Santa Cruz-grown cannabis and grade AA butter, slow cooked for consistent potency. 1000mg THC per 4 oz jar, about 10mg per 1/4 teaspoon. Use it in baking, on toast or in any recipe that calls for butter. Indica."
+  },
+  {
+   "line": "Cannabutter",
+   "name": "Cannabutter, 2000mg Indica",
+   "dose": "2000mg THC per 4 oz jar · about 20mg per 1/4 tsp · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Cannabutter_2000mg_Indica_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Cannabutter_2000mg_02-Product.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1Ox1qt4gC0rsv22SL_gUr5sIt3mmOvqI3",
+     "file": "BigPetes_Cannabutter_2000mg_Indica_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1_A-BW1Sva322I6mdgL5eFyZwfmNUSUBU",
+     "file": "BigPetes_Cannabutter_2000mg_02-Product_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/1ZlxTzXjxQ69ly8G5yJOeDG88FCnX247f",
+   "desc": "Double-strength full-spectrum cannabutter made with Santa Cruz-grown cannabis and grade AA butter, slow cooked for consistent potency. 2000mg THC per 4 oz jar, about 20mg per 1/4 teaspoon, for experienced home cooks. Indica."
+  }
+ ],
+ "promos": [
+  {
+   "name": "2 for $25 Mix & Match",
+   "when": "Running now",
+   "desc": "Any 2 Big Pete's gummies, Sour Belts or crispy treats for $25.",
+   "img": "t/p_2for25.webp",
+   "files": [
+    {
+     "name": "2 for $25 table tent",
+     "fmt": "Print 5x7 · PDF",
+     "size": "2.6 MB",
+     "url": "https://drive.google.com/uc?export=download&id=10C4L9W5gzwiWyirQ1UIRK8kxwKJbKY7I"
+    },
+    {
+     "name": "2 for $25 poster",
+     "fmt": "Print 8.5x11 · PDF",
+     "size": "5.2 MB",
+     "url": "https://drive.google.com/uc?export=download&id=1QCpeHcndq7uHmdqThqQWrap1rMxS1O3c"
+    },
+    {
+     "name": "2 for $25 TV screen",
+     "fmt": "TV 1920×1080 · PNG",
+     "size": "2.3 MB",
+     "url": "https://drive.google.com/uc?export=download&id=1F2yaTLBCHxqs5gN9C_0i-Cc84ur4M8EC"
+    }
+   ],
+   "folder": "https://drive.google.com/drive/folders/1LczT_1joTJmViYa7jjLzhmDHPdyO6hxq"
+  },
+  {
+   "name": "Holiday Maple Caramel Crispy",
+   "when": "Limited release",
+   "desc": "Signage for the limited holiday Maple Caramel crispy treat.",
+   "img": "t/p_maple.webp",
+   "files": [
+    {
+     "name": "Holiday Maple Caramel sign",
+     "fmt": "Print 5x7 · PNG",
+     "size": "6.4 MB",
+     "url": "https://drive.google.com/uc?export=download&id=1wC_f4ZkIr-wdvLD0AR-MgBBVtTvIc-BD"
+    },
+    {
+     "name": "Holiday Maple Caramel sign",
+     "fmt": "Print 8.5x11 · PNG",
+     "size": "6.9 MB",
+     "url": "https://drive.google.com/uc?export=download&id=19gK1lPaHVFpHYC2HjFbpsRDzXzL3PDPL"
+    },
+    {
+     "name": "Holiday Maple Caramel TV screen",
+     "fmt": "TV 1920×1080 · PNG",
+     "size": "4.9 MB",
+     "url": "https://drive.google.com/uc?export=download&id=100sGkXwp2t6n4xWvS0ywSZ1cmOpcRSWO"
+    }
+   ],
+   "folder": "https://drive.google.com/drive/folders/1P94EPem0rEJmBPJ3JJOjJ_OKRxCCgTQe"
+  },
+  {
+   "name": "Cannabutter: The Perfect Gift",
+   "when": "Holiday season (evergreen)",
+   "desc": "Position Big Pete's Cannabutter as a holiday gift for home bakers. Put the sign by the register or on the cannabutter shelf and run the TV slide through December.",
+   "img": "t/p_perfectgift.webp",
+   "files": [
+    {
+     "name": "Counter sign",
+     "fmt": "Print 5x7 · JPG",
+     "size": "0.6 MB",
+     "url": "https://drive.google.com/uc?export=download&id=10O9VNm9uqdor7-kl8_IdWJp835v_Bh4X"
+    },
+    {
+     "name": "Poster",
+     "fmt": "Print 8x10 · JPG",
+     "size": "1.0 MB",
+     "url": "https://drive.google.com/uc?export=download&id=16w0lKChOUmuG9MejFeuHYPhfUMCoIboq"
+    },
+    {
+     "name": "TV slide",
+     "fmt": "1920x1080 · JPG",
+     "size": "0.5 MB",
+     "url": "https://drive.google.com/uc?export=download&id=16bnCKDUcceLK5fHVRYpg7s5PXB59FFai"
+    },
+    {
+     "name": "Recipe book to share with cannabutter buyers",
+     "fmt": "PDF",
+     "size": "5 MB",
+     "url": "https://drive.google.com/uc?export=download&id=1ZBeB8ALDflT2IZ20DydTwRybRag6tPHw",
+     "thumb": "t/tr_cookbook_white.webp"
+    }
+   ],
+   "folder": "https://drive.google.com/drive/folders/1u0ITCraYXmPBIs8vhQLDz1LoMzb1nUkT"
+  },
+  {
+   "name": "The Perfect Stocking Stuffer",
+   "when": "Holiday season (evergreen)",
+   "desc": "\"Even Santa loves cookies.\" A ready-to-post square for your store's Instagram, menu banner or email in the weeks before Christmas.",
+   "img": "t/p_stocking.webp",
+   "files": [
+    {
+     "name": "Social post",
+     "fmt": "1080x1080 · JPG",
+     "size": "0.2 MB",
+     "url": "https://drive.google.com/uc?export=download&id=1EIHICCcWFnbeoZIsNJYIC8xeOw6jtKdN"
+    }
+   ],
+   "folder": "https://drive.google.com/drive/folders/1u0ITCraYXmPBIs8vhQLDz1LoMzb1nUkT"
+  },
+  {
+   "name": "2026 Farmers Cup Winner",
+   "when": "Evergreen",
+   "desc": "Award badge and packaging shot to show off the win at the counter and online.",
+   "img": "t/p_farmers.webp",
+   "files": [
+    {
+     "name": "Farmers Cup winner graphic",
+     "fmt": "Graphic · PNG",
+     "size": "1.9 MB",
+     "url": "https://drive.google.com/uc?export=download&id=1d-xjbUvZQAsLD_1ax8Por03Hp7B2-bE1"
+    },
+    {
+     "name": "Farmers Cup award badge",
+     "fmt": "Badge · PNG",
+     "size": "2.1 MB",
+     "url": "https://drive.google.com/uc?export=download&id=1EKX2uA8Ha6v8Ef3DujNHuac4AGbBVh5p"
+    },
+    {
+     "name": "Packaging with award sticker",
+     "fmt": "Graphic · PNG",
+     "size": "0.7 MB",
+     "url": "https://drive.google.com/uc?export=download&id=1oh5yvdzZQXMFiLCcBuqN8zMd6-g8nNpD"
+    }
+   ],
+   "folder": "https://drive.google.com/drive/folders/1AErEW4-7kgl4Us_YPNDdJNmpV1OVTWay"
+  },
+  {
+   "name": "Fresh Baked Club",
+   "when": "Ongoing",
+   "desc": "Big Pete's free customer club. This season, members get our Holiday Recipe Book. Print the 5x7 sign for your counter; the QR takes shoppers straight to signup.",
+   "img": "t/p_fbc.webp",
+   "link": "https://www.bigpetestreats.com/fresh-baked-club",
+   "cta": "Open signup page",
+   "files": [
+    {
+     "name": "Fresh Baked Club holiday sign",
+     "fmt": "Print 5x7 · PNG",
+     "size": "4.2 MB",
+     "url": "https://drive.google.com/uc?export=download&id=1-xUq1eVf3vr68ZWkvMG6RCHCXsdXdAeh"
+    }
+   ],
+   "added": "2026-12-07"
+  }
+ ],
+ "logos": [
+  {
+   "name": "Primary logo, black and lime",
+   "img": "t/l_primary.webp",
+   "files": [
+    {
+     "name": "Primary logo",
+     "fmt": "PNG, transparent",
+     "size": "0.2 MB",
+     "url": "https://drive.google.com/uc?export=download&id=1iov7ORQgmhd_uHG5XZuaBnr47H0mZdQH"
+    },
+    {
+     "name": "Primary logo",
+     "fmt": "AI, vector",
+     "size": "2 MB",
+     "url": "https://drive.google.com/uc?export=download&id=1cu0-5ea_85sC2U5hgMx6qJgGixfUL5IM"
+    }
+   ],
+   "short": "Primary, black and lime"
+  },
+  {
+   "name": "Logo, white and lime (for dark backgrounds)",
+   "img": "t/l_white.webp",
+   "dark": true,
+   "files": [
+    {
+     "name": "White logo",
+     "fmt": "PNG, transparent",
+     "size": "0.1 MB",
+     "url": "https://drive.google.com/uc?export=download&id=1c7ljur6JLDwWz0f75ven1hjTljvT-CbI"
+    }
+   ],
+   "short": "White and lime, for dark backgrounds"
+  },
+  {
+   "name": "Logo, black",
+   "img": "t/l_black.webp",
+   "files": [
+    {
+     "name": "Black logo",
+     "fmt": "PNG, transparent",
+     "size": "0.1 MB",
+     "url": "https://drive.google.com/uc?export=download&id=1Dm5Fhk154ZgvVbVnvmewDXrLKKD6x5_n"
+    }
+   ],
+   "short": "All black"
+  },
+  {
+   "name": "Logo, black and blue",
+   "img": "t/l_blue.webp",
+   "files": [
+    {
+     "name": "Black and blue logo",
+     "fmt": "PNG, transparent",
+     "size": "0.2 MB",
+     "url": "https://drive.google.com/uc?export=download&id=1_T4jeen0VPt2gzAYtQ4eoayjqPNRaiVR"
+    }
+   ],
+   "short": "Black and blue"
+  }
+ ],
+ "training": [
+  {
+   "name": "Get Certified Baked",
+   "desc": "Free 20-minute training for budtenders. Finish the course to earn a Big Pete's tee and this Certified Baked enamel pin.",
+   "link": "https://www.bigpetestreats.com/training",
+   "cta": "Start the course",
+   "img": "t/tr_cb_tee_pin.webp",
+   "alt": "Big Pete's Certified Baked tee and enamel pin",
+   "fit": "contain"
+  },
+  {
+   "name": "Counter handouts",
+   "desc": "Print these for your team. The quick reference covers the lineup, doses and talking points. The leave-behind tells the Big Pete's story.",
+   "files": [
+    {
+     "name": "Budtender quick reference",
+     "fmt": "Print 8.5x11 · PDF",
+     "size": "1.8 MB",
+     "url": "https://drive.google.com/uc?export=download&id=11EoUqIJ6SNUptsqHJmz7cBB8KnXzv3py",
+     "thumb": "t/tr_quickref.webp"
+    },
+    {
+     "name": "Brand and product leave-behind",
+     "fmt": "Print 8.5x11 · PDF",
+     "size": "2.8 MB",
+     "url": "https://drive.google.com/uc?export=download&id=1x-e13YQgnGMn1ZSqAt89Y3F6MQBOOVtE",
+     "thumb": "t/tr_leavebehind.webp"
+    }
+   ]
+  }
+ ],
+ "buyers": [
+  {
+   "name": "Wholesale price sheet",
+   "desc": "Current unit, MSRP and case pricing for every product.",
+   "img": "t/b_price.webp",
+   "files": [
+    {
+     "name": "Wholesale price sheet",
+     "fmt": "PDF",
+     "size": "3.6 MB",
+     "url": "https://drive.google.com/uc?export=download&id=1FZaMtX7-qSyffaV71bCw-RlGDA3khpKN"
+    }
+   ]
+  },
+  {
+   "name": "New Store Starter Deal",
+   "desc": "Buy 5 cases, get 2 for pennies, plus staff samples.",
+   "img": "t/b_nsd.webp",
+   "files": [
+    {
+     "name": "New Store Starter Deal flyer",
+     "fmt": "PDF",
+     "size": "3.5 MB",
+     "url": "https://drive.google.com/uc?export=download&id=1FPVV99WVOazJQk4vt_tEWL554D2x15MT"
+    }
+   ]
+  }
+ ],
+ "feature": {
+  "kicker": "New for the holidays",
+  "title": "Holiday Maple Caramel Crispy Treat",
+  "desc": "Our limited holiday release: crispy rice and marshmallow with maple caramel, made with Big Pete's cannabutter. 100mg, pre-cut into 10 pieces. Available while supplies last, so get it on your shelf and menu now.",
+  "img": "t/m_BigPetes_Crispy_HolidayMapleCaramel_100mg_Indica_01-Hero.webp",
+  "ctas": [
+   {
+    "label": "Order on Waveform",
+    "href": "https://ksslive.com/ca/shop",
+    "ext": true
+   },
+   {
+    "label": "Get the signs",
+    "href": "#promos"
+   },
+   {
+    "label": "Wholesale price sheet",
+    "href": "https://drive.google.com/uc?export=download&id=1FZaMtX7-qSyffaV71bCw-RlGDA3khpKN",
+    "ext": true,
+    "alt": true
+   }
+  ],
+  "also": [
+   {
+    "name": "Cannabutter: The Perfect Gift",
+    "img": "t/p_perfectgift.webp",
+    "href": "#promos"
+   },
+   {
+    "name": "Fresh Baked Club holiday recipe book",
+    "img": "t/p_fbc.webp",
+    "href": "#promos"
+   },
+   {
+    "name": "The Perfect Stocking Stuffer",
+    "img": "t/p_stocking.webp",
+    "href": "#promos"
+   }
+  ]
+ },
+ "calendar": {
+  "title": "Q1 2027 promo calendar",
+  "quarter": "Q1 2027",
+  "how": [
+   "Want to run a promo? Email your Waveform or Big Pete's rep to sign your store up.",
+   "Run the offer on the listed dates. Signs, TV slides and social posts post here about 30 days before each promo.",
+   "Send your sales report after the promo and we credit your account."
+  ],
+  "items": [
+   {
+    "start": "2027-01-01",
+    "end": "2027-01-03",
+    "dates": "Fri, Jan 1 – Sun, Jan 3",
+    "month": "January",
+    "name": "New Year, New (Guilt-Free) Me",
+    "offer": "BOGO 50% off Big Pete's Gummies",
+    "type": "Customer promo",
+    "files": [
+     {
+      "name": "Counter sign",
+      "fmt": "Print 5x7 · JPG",
+      "size": "0.6 MB",
+      "url": "https://drive.google.com/uc?export=download&id=1N3kI6LQJBOfd6spxXzLo5u2LFO2MSgmy",
+      "thumb": "t/cal_ny_5x7.webp"
+     },
+     {
+      "name": "Poster",
+      "fmt": "Print 8.5x11 · JPG",
+      "size": "1.1 MB",
+      "url": "https://drive.google.com/uc?export=download&id=1zgZnpLvONPCgufRg0WrtaLMrCC2yhTAn",
+      "thumb": "t/cal_ny_8.5x11.webp"
+     },
+     {
+      "name": "TV screen",
+      "fmt": "1920x1080 · JPG",
+      "size": "0.4 MB",
+      "url": "https://drive.google.com/uc?export=download&id=1ro1utJt8SoY0zmEktp-_jQPlmEn1oylp",
+      "thumb": "t/cal_ny_TV.webp"
+     }
+    ],
+    "folder": "https://drive.google.com/drive/folders/17LRFRBPNQ_yk7Dwt8lBChn1ezpJGfXBR",
+    "preview": "t/cal_ny_prev.webp"
+   },
+   {
+    "start": "2027-01-27",
+    "end": "2027-01-27",
+    "dates": "Wed, Jan 27",
+    "month": "January",
+    "name": "NorCal Waveform Trade Show",
+    "offer": "Buy 5 cases, get 2 cases. Free measuring spoon and cookbook with every Big Pete's Cannabutter order.",
+    "type": "Buyer deal",
+    "files": [],
+    "note": "Waveform Brand Showcase · Block15, 252 2nd St, Oakland · 12 to 6 pm · For budtenders, buyers and shops",
+    "link": {
+     "label": "RSVP",
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLSf2uOksHD3bnwEIR4h6zWq00juYlyoW7T1Stv3p3Ul0G9dHCA/viewform"
+    }
+   },
+   {
+    "start": "2027-02-13",
+    "end": "2027-02-15",
+    "dates": "Sat, Feb 13 – Mon, Feb 15",
+    "month": "February",
+    "name": "Treats for Your Sweets",
+    "offer": "20% off all Big Pete's Treats",
+    "note": "Super Bowl, Valentine's Day and Presidents Day weekend",
+    "type": "Customer promo",
+    "files": [
+     {
+      "name": "Counter sign",
+      "fmt": "Print 5x7 · JPG",
+      "size": "0.5 MB",
+      "url": "https://drive.google.com/uc?export=download&id=1TkvaHY4nzk25TegIFGqVzbqO3YFZCwz1",
+      "thumb": "t/cal_vd_5x7.webp"
+     },
+     {
+      "name": "Poster",
+      "fmt": "Print 8.5x11 · JPG",
+      "size": "1.0 MB",
+      "url": "https://drive.google.com/uc?export=download&id=1uhveGiCOInYGbgVrinGXsjyK1k2AVsx_",
+      "thumb": "t/cal_vd_8.5x11.webp"
+     },
+     {
+      "name": "TV screen",
+      "fmt": "1920x1080 · JPG",
+      "size": "0.4 MB",
+      "url": "https://drive.google.com/uc?export=download&id=1HlkSMd0aGGy0rv9r3bULaY9ksA5C6pjY",
+      "thumb": "t/cal_vd_TV.webp"
+     }
+    ],
+    "folder": "https://drive.google.com/drive/folders/17tJva-OlS_u8kt3XZQ5vtzm3KJgbpcu9",
+    "preview": "t/cal_vd_prev.webp"
+   },
+   {
+    "start": "2027-03-17",
+    "end": "2027-03-17",
+    "dates": "Wed, Mar 17",
+    "month": "March",
+    "name": "St. Patrick's Day",
+    "offer": "20% off all Big Pete's Treats",
+    "type": "Customer promo",
+    "files": [
+     {
+      "name": "Counter sign",
+      "fmt": "Print 5x7 · JPG",
+      "size": "0.5 MB",
+      "url": "https://drive.google.com/uc?export=download&id=14WRTeygFTBNRADnpNEMtLT5X5pEF-7PE",
+      "thumb": "t/cal_sp_5x7.webp"
+     },
+     {
+      "name": "Poster",
+      "fmt": "Print 8.5x11 · JPG",
+      "size": "1.0 MB",
+      "url": "https://drive.google.com/uc?export=download&id=1-3RmAlVZbni3zLSRlaPHDBkNbG7tYweU",
+      "thumb": "t/cal_sp_8.5x11.webp"
+     },
+     {
+      "name": "TV screen",
+      "fmt": "1920x1080 · JPG",
+      "size": "0.4 MB",
+      "url": "https://drive.google.com/uc?export=download&id=1dJ8_dJ17nO1D_IWRaTebm58scuz7WBGW",
+      "thumb": "t/cal_sp_TV.webp"
+     }
+    ],
+    "folder": "https://drive.google.com/drive/folders/1RYu7LvWqw-a59LGRC84kM3PSoC2sZJ3d",
+    "preview": "t/cal_sp_prev.webp"
+   }
+  ],
+  "contact": "anthony@bigpetestreats.com"
+ },
+ "updated": "2026-12-07",
+ "brand": {
+  "tagline": "Cookies That Treat You Right",
+  "groups": [
+   {
+    "title": "Brand colors",
+    "colors": [
+     {
+      "name": "Big Pete's Lime",
+      "hex": "#97D700",
+      "pms": "PMS 375 C",
+      "cmyk": "C40 M0 Y98 K0"
+     },
+     {
+      "name": "Grey",
+      "hex": "#1A1A1A",
+      "pms": "",
+      "cmyk": "C0 M0 Y0 K90"
+     }
+    ]
+   },
+   {
+    "title": "Flavor colors",
+    "colors": [
+     {
+      "name": "Chocolate Chip",
+      "hex": "#97D700",
+      "pms": "PMS 375 C",
+      "cmyk": "C40 M0 Y98 K0"
+     },
+     {
+      "name": "Cinnamon & Sugar",
+      "hex": "#E4002B",
+      "pms": "PMS 185 C",
+      "cmyk": "C0 M100 Y89 K0"
+     },
+     {
+      "name": "Peanut Butter",
+      "hex": "#D19000",
+      "pms": "PMS 7550 C",
+      "cmyk": "C0 M36 Y100 K10"
+     },
+     {
+      "name": "Double Chocolate",
+      "hex": "#A45A2A",
+      "pms": "PMS 470 C",
+      "cmyk": "C3 M62 Y88 K30"
+     }
+    ]
+   }
+  ],
+  "fonts": [
+   {
+    "use": "All brand type, Light to Black, with Alternate cuts",
+    "name": "DIN"
+   }
+  ],
+  "rules": [
+   "Use the full-color logo on light backgrounds and the white logo on dark ones.",
+   "Don't stretch, recolor, rotate or redraw the logo.",
+   "Our background pattern pairs the cannabis leaf with the shaka hand. Keep it light grey and in the background.",
+   "Include DCC-10002397 and “For use only by adults 21 and older” on anything you print or post."
+  ],
+  "img": "t/brand_sheet.webp",
+  "file": {
+   "name": "Big Pete's brand sheet",
+   "fmt": "PDF",
+   "size": "1.3 MB",
+   "url": "https://drive.google.com/uc?export=download&id=1_1Xy9OYfd9pEclUscWhRJXryveAZkqaC"
+  }
+ },
+ "lines": {
+  "Crispy Treats": {
+   "blurb": "Crispy rice and marshmallow bars, 100mg, pre-cut into 10 pieces.",
+   "img": "t/m_BigPetes_Crispy_Original_100mg_Indica_01-Hero.webp"
+  },
+  "Cookies": {
+   "blurb": "Singles, extra-strength and 10 packs, baked with Big Pete's cannabutter.",
+   "img": "t/m_BigPetes_Cookie_ChocolateChip_100mg-10Pack_Indica_01-Hero.webp"
+  },
+  "Gummies": {
+   "blurb": "Fast-acting live rosin gummies, 10 x 10mg, 1g of sugar each.",
+   "img": "t/m_BigPetes_Gummies_StrawberryWatermelon_100mg-10Pack_Indica_01-Hero.webp"
+  },
+  "Sour Belts": {
+   "blurb": "Live rosin gummy belts, 2 x 50mg, scored into 10mg pieces.",
+   "img": "t/m_BigPetes_SourBelts_BlueRaspberry_100mg-2Pack_Sativa_01-Hero.webp"
+  },
+  "Cannabutter": {
+   "blurb": "Full-spectrum cannabutter for cooking at home, in 1000mg and 2000mg jars.",
+   "img": "t/tile_cannabutter.webp"
+  }
+ },
+ "track": "https://script.google.com/macros/s/AKfycbxlGO90xse-3b93kgJMI27yVkctrBWCn9wzRZImHbWzRrP4K4yZF9J2hVJrtsJjBiwW1Q/exec",
+ "theme": "holiday",
+ "banner": {
+  "html": "<b><span class=\"lg2\">Holiday Maple Caramel Crispy Treat</span><span class=\"sm\">Holiday Crispy Treat</span></b> is back<span class=\"lg2\"> for a limited time</span>. <u>Order now &rarr;</u>",
+  "href": "https://ksslive.com/ca/shop"
+ }
+}
