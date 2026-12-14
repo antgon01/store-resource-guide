@@ -130,7 +130,7 @@ section{padding:40px 0 8px}
 .mon{border-bottom:2px solid var(--ink);padding-bottom:6px}
 .ev .dt{align-self:start}.evp{display:block;margin-top:12px;border-radius:10px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.18)}.evp img{display:block;width:100%;height:auto}
 @media(min-width:821px){.ev .dt{grid-row:span 2}.evf{grid-column:2/-1!important;padding-left:0!important}}
-@media(max-width:820px){.evp{max-width:260px}}
+@media(max-width:820px){.evp{max-width:min(100%,320px);margin:14px auto 4px}}
 .evf{grid-column:1/-1;display:grid;gap:10px}.evf .files{grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:0 18px}
 @media(min-width:821px){.evf{padding-left:194px}}
 @media(max-width:820px){.ev{grid-template-columns:1fr;gap:4px}.ev .st{text-align:left}}
@@ -204,7 +204,7 @@ function cal(){const c=D.calendar;if(!c)return;$("cal-h").textContent=c.title;$(
   if(e.month!==m){m=e.month;out+=`<div class="mon">${esc(m)}</div>`}
   let status;if(en<today)status="Ended";else if(e.files&&e.files.length)status=`<b style="color:var(--ink)">Signs ready</b>`;else if(e.type==="Buyer deal")status="Order through your rep or Waveform";else if(today<ready)status=`Signs post by ${fmt(ready)}`;else status="Signs coming soon";
   if(e.link&&en>=today)status+=`<div><a class="dlq" href="${esc(e.link.url)}" target="_blank" rel="noopener">${esc(e.link.label)}</a></div>`;
-  out+=`<article class="ev"><div class="dt">${esc(e.dates)}${e.preview&&en>=today?`<a class="evp" href="${esc(e.files[0].url)}" target="_blank" rel="noopener"><img src="${esc(e.preview)}" alt="${esc(e.name)} sign preview" loading="lazy"></a>`:""}</div><div><h3>${esc(e.name)}</h3><div class="off">${esc(e.offer)}</div>${e.note?`<div class="nt">${esc(e.note)}</div>`:""}<div class="ty">${esc(e.type)}</div></div><div class="st">${status}</div>${e.files&&e.files.length&&en>=today?`<div class="evf">${files(e.files)}${e.folder?allBtn(e.folder,"Get all "+esc(e.name)+" files"):""}</div>`:""}</article>`}
+  out+=`<article class="ev"><div class="dt">${esc(e.dates)}${e.preview&&en>=today?`<a class="evp" href="${esc(e.files&&e.files.length?e.files[0].url:e.link?e.link.url:"#")}" target="_blank" rel="noopener"><img src="${esc(e.preview)}" alt="${esc(e.name)}${e.files&&e.files.length?" sign preview":""}" loading="lazy"></a>`:""}</div><div><h3>${esc(e.name)}</h3><div class="off">${esc(e.offer)}</div>${e.note?`<div class="nt">${esc(e.note)}</div>`:""}<div class="ty">${esc(e.type)}</div></div><div class="st">${status}</div>${e.files&&e.files.length&&en>=today?`<div class="evf">${files(e.files)}${e.folder?allBtn(e.folder,"Get all "+esc(e.name)+" files"):""}</div>`:""}</article>`}
  $("g-cal").innerHTML=out}
 function render(){const t=Q=$("q").value.trim();
  renderMenu(t);cal();
