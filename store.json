@@ -1,6 +1,138 @@
 {
  "products": [
   {
+   "line": "Gummies",
+   "name": "Strawberry & Watermelon Live Rosin Gummies",
+   "dose": "100mg THC · 10 x 10mg · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Gummies_StrawberryWatermelon_100mg-10Pack_Indica_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Gummies_StrawberryWatermelon_100mg-10Pack_Indica_02-Product.webp"
+    },
+    {
+     "view": "Lifestyle",
+     "src": "t/m_BigPetes_Gummies_03-Lifestyle.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1tvs9TZ9rLTTRZYlGBPaB-7RV_YYe2TTS",
+     "file": "BigPetes_Gummies_StrawberryWatermelon_100mg-10Pack_Indica_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1FRFpDRAlQbT6TFtbMg6PaWK_OXkgjG0M",
+     "file": "BigPetes_Gummies_StrawberryWatermelon_100mg-10Pack_Indica_02-Product_1200.jpg"
+    },
+    {
+     "name": "Third image (lifestyle)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1HVF5btv-M_4CzsYa6_IqeMtqak2cCUTa",
+     "file": "BigPetes_Gummies_03-Lifestyle_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/12alEADxbe_Q99HSvFUu0YsBhNpvzFrYO",
+   "desc": "Fresh strawberry and juicy watermelon. Fast-acting live rosin gummies made with real fruit juice, 1g of sugar per piece, vegan and gluten-free. 10 gummies of 10mg each. Indica."
+  },
+  {
+   "line": "Gummies",
+   "name": "Pineapple & Guava Live Rosin Gummies",
+   "dose": "100mg THC · 10 x 10mg · Sativa",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Gummies_PineappleGuava_100mg-10Pack_Sativa_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Gummies_PineappleGuava_100mg-10Pack_Sativa_02-Product.webp"
+    },
+    {
+     "view": "Lifestyle",
+     "src": "t/m_BigPetes_Gummies_03-Lifestyle.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1eeLMufS49v0gY6014xXBNr3f-Y6al9S6",
+     "file": "BigPetes_Gummies_PineappleGuava_100mg-10Pack_Sativa_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1rJxtNUs5L0Q5ZqgkgMb-XINgL5Olu86X",
+     "file": "BigPetes_Gummies_PineappleGuava_100mg-10Pack_Sativa_02-Product_1200.jpg"
+    },
+    {
+     "name": "Third image (lifestyle)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1HVF5btv-M_4CzsYa6_IqeMtqak2cCUTa",
+     "file": "BigPetes_Gummies_03-Lifestyle_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/12alEADxbe_Q99HSvFUu0YsBhNpvzFrYO",
+   "desc": "Tropical pineapple and guava. Fast-acting live rosin gummies made with real fruit juice, 1g of sugar per piece, vegan and gluten-free. 10 gummies of 10mg each. Sativa."
+  },
+  {
+   "line": "Gummies",
+   "name": "Sleepytime Cherries & Berries Live Rosin Gummies",
+   "dose": "100mg THC + 50mg CBN · 10 x 10mg · Indica",
+   "images": [
+    {
+     "view": "Hero",
+     "src": "t/m_BigPetes_Gummies_CherriesBerries_100mg-50mgCBN-10Pack_Indica_01-Hero.webp"
+    },
+    {
+     "view": "Product",
+     "src": "t/m_BigPetes_Gummies_CherriesBerries_100mg-50mgCBN-10Pack_Indica_02-Product.webp"
+    },
+    {
+     "view": "Lifestyle",
+     "src": "t/m_BigPetes_Gummies_03-Lifestyle.webp"
+    }
+   ],
+   "files": [
+    {
+     "name": "Hero image (use as main photo)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1BAk8xjPWFC9KK_5pSi_V3PD6znjdl4NA",
+     "file": "BigPetes_Gummies_CherriesBerries_100mg-50mgCBN-10Pack_Indica_01-Hero_1200.jpg"
+    },
+    {
+     "name": "Product image",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1oUaUZuvRcg56F7Bm4d6QdwebYkKUXB4i",
+     "file": "BigPetes_Gummies_CherriesBerries_100mg-50mgCBN-10Pack_Indica_02-Product_1200.jpg"
+    },
+    {
+     "name": "Third image (lifestyle)",
+     "fmt": "JPG 1200×1200",
+     "size": "",
+     "url": "https://drive.google.com/uc?export=download&id=1HVF5btv-M_4CzsYa6_IqeMtqak2cCUTa",
+     "file": "BigPetes_Gummies_03-Lifestyle_1200.jpg"
+    }
+   ],
+   "setUrl": "https://drive.google.com/drive/folders/12alEADxbe_Q99HSvFUu0YsBhNpvzFrYO",
+   "desc": "Sweet cherries and mixed berries. Fast-acting live rosin gummies blended with THC and CBN, made with real fruit juice, 1g of sugar per piece, vegan and gluten-free. 10 gummies of 10mg THC and 5mg CBN each. Indica."
+  },
+  {
    "line": "Crispy Treats",
    "name": "Fruity Crispy Marshmallow Treat",
    "dose": "100mg THC · Indica",
@@ -661,138 +793,6 @@
    "desc": "Our classic chocolate chip cookie with CBN added, made with Big Pete's cannabutter for nighttime. 10 cookies of 10mg THC and 5mg CBN each, 100mg THC and 50mg CBN per pack. Indica."
   },
   {
-   "line": "Gummies",
-   "name": "Strawberry & Watermelon Live Rosin Gummies",
-   "dose": "100mg THC · 10 x 10mg · Indica",
-   "images": [
-    {
-     "view": "Hero",
-     "src": "t/m_BigPetes_Gummies_StrawberryWatermelon_100mg-10Pack_Indica_01-Hero.webp"
-    },
-    {
-     "view": "Product",
-     "src": "t/m_BigPetes_Gummies_StrawberryWatermelon_100mg-10Pack_Indica_02-Product.webp"
-    },
-    {
-     "view": "Lifestyle",
-     "src": "t/m_BigPetes_Gummies_03-Lifestyle.webp"
-    }
-   ],
-   "files": [
-    {
-     "name": "Hero image (use as main photo)",
-     "fmt": "JPG 1200×1200",
-     "size": "",
-     "url": "https://drive.google.com/uc?export=download&id=1tvs9TZ9rLTTRZYlGBPaB-7RV_YYe2TTS",
-     "file": "BigPetes_Gummies_StrawberryWatermelon_100mg-10Pack_Indica_01-Hero_1200.jpg"
-    },
-    {
-     "name": "Product image",
-     "fmt": "JPG 1200×1200",
-     "size": "",
-     "url": "https://drive.google.com/uc?export=download&id=1FRFpDRAlQbT6TFtbMg6PaWK_OXkgjG0M",
-     "file": "BigPetes_Gummies_StrawberryWatermelon_100mg-10Pack_Indica_02-Product_1200.jpg"
-    },
-    {
-     "name": "Third image (lifestyle)",
-     "fmt": "JPG 1200×1200",
-     "size": "",
-     "url": "https://drive.google.com/uc?export=download&id=1HVF5btv-M_4CzsYa6_IqeMtqak2cCUTa",
-     "file": "BigPetes_Gummies_03-Lifestyle_1200.jpg"
-    }
-   ],
-   "setUrl": "https://drive.google.com/drive/folders/12alEADxbe_Q99HSvFUu0YsBhNpvzFrYO",
-   "desc": "Fresh strawberry and juicy watermelon. Fast-acting live rosin gummies made with real fruit juice, 1g of sugar per piece, vegan and gluten-free. 10 gummies of 10mg each. Indica."
-  },
-  {
-   "line": "Gummies",
-   "name": "Pineapple & Guava Live Rosin Gummies",
-   "dose": "100mg THC · 10 x 10mg · Sativa",
-   "images": [
-    {
-     "view": "Hero",
-     "src": "t/m_BigPetes_Gummies_PineappleGuava_100mg-10Pack_Sativa_01-Hero.webp"
-    },
-    {
-     "view": "Product",
-     "src": "t/m_BigPetes_Gummies_PineappleGuava_100mg-10Pack_Sativa_02-Product.webp"
-    },
-    {
-     "view": "Lifestyle",
-     "src": "t/m_BigPetes_Gummies_03-Lifestyle.webp"
-    }
-   ],
-   "files": [
-    {
-     "name": "Hero image (use as main photo)",
-     "fmt": "JPG 1200×1200",
-     "size": "",
-     "url": "https://drive.google.com/uc?export=download&id=1eeLMufS49v0gY6014xXBNr3f-Y6al9S6",
-     "file": "BigPetes_Gummies_PineappleGuava_100mg-10Pack_Sativa_01-Hero_1200.jpg"
-    },
-    {
-     "name": "Product image",
-     "fmt": "JPG 1200×1200",
-     "size": "",
-     "url": "https://drive.google.com/uc?export=download&id=1rJxtNUs5L0Q5ZqgkgMb-XINgL5Olu86X",
-     "file": "BigPetes_Gummies_PineappleGuava_100mg-10Pack_Sativa_02-Product_1200.jpg"
-    },
-    {
-     "name": "Third image (lifestyle)",
-     "fmt": "JPG 1200×1200",
-     "size": "",
-     "url": "https://drive.google.com/uc?export=download&id=1HVF5btv-M_4CzsYa6_IqeMtqak2cCUTa",
-     "file": "BigPetes_Gummies_03-Lifestyle_1200.jpg"
-    }
-   ],
-   "setUrl": "https://drive.google.com/drive/folders/12alEADxbe_Q99HSvFUu0YsBhNpvzFrYO",
-   "desc": "Tropical pineapple and guava. Fast-acting live rosin gummies made with real fruit juice, 1g of sugar per piece, vegan and gluten-free. 10 gummies of 10mg each. Sativa."
-  },
-  {
-   "line": "Gummies",
-   "name": "Sleepytime Cherries & Berries Live Rosin Gummies",
-   "dose": "100mg THC + 50mg CBN · 10 x 10mg · Indica",
-   "images": [
-    {
-     "view": "Hero",
-     "src": "t/m_BigPetes_Gummies_CherriesBerries_100mg-50mgCBN-10Pack_Indica_01-Hero.webp"
-    },
-    {
-     "view": "Product",
-     "src": "t/m_BigPetes_Gummies_CherriesBerries_100mg-50mgCBN-10Pack_Indica_02-Product.webp"
-    },
-    {
-     "view": "Lifestyle",
-     "src": "t/m_BigPetes_Gummies_03-Lifestyle.webp"
-    }
-   ],
-   "files": [
-    {
-     "name": "Hero image (use as main photo)",
-     "fmt": "JPG 1200×1200",
-     "size": "",
-     "url": "https://drive.google.com/uc?export=download&id=1BAk8xjPWFC9KK_5pSi_V3PD6znjdl4NA",
-     "file": "BigPetes_Gummies_CherriesBerries_100mg-50mgCBN-10Pack_Indica_01-Hero_1200.jpg"
-    },
-    {
-     "name": "Product image",
-     "fmt": "JPG 1200×1200",
-     "size": "",
-     "url": "https://drive.google.com/uc?export=download&id=1oUaUZuvRcg56F7Bm4d6QdwebYkKUXB4i",
-     "file": "BigPetes_Gummies_CherriesBerries_100mg-50mgCBN-10Pack_Indica_02-Product_1200.jpg"
-    },
-    {
-     "name": "Third image (lifestyle)",
-     "fmt": "JPG 1200×1200",
-     "size": "",
-     "url": "https://drive.google.com/uc?export=download&id=1HVF5btv-M_4CzsYa6_IqeMtqak2cCUTa",
-     "file": "BigPetes_Gummies_03-Lifestyle_1200.jpg"
-    }
-   ],
-   "setUrl": "https://drive.google.com/drive/folders/12alEADxbe_Q99HSvFUu0YsBhNpvzFrYO",
-   "desc": "Sweet cherries and mixed berries. Fast-acting live rosin gummies blended with THC and CBN, made with real fruit juice, 1g of sugar per piece, vegan and gluten-free. 10 gummies of 10mg THC and 5mg CBN each. Indica."
-  },
-  {
    "line": "Sour Belts",
    "name": "Sour Blue Raspberry Gummy Belts",
    "dose": "100mg THC · 2 belts · Sativa",
@@ -1009,82 +1009,6 @@
    "folder": "https://drive.google.com/drive/folders/1LczT_1joTJmViYa7jjLzhmDHPdyO6hxq"
   },
   {
-   "name": "Holiday Maple Caramel Crispy",
-   "when": "Limited release",
-   "desc": "Signage for the limited holiday Maple Caramel crispy treat.",
-   "img": "t/p_maple.webp",
-   "files": [
-    {
-     "name": "Holiday Maple Caramel sign",
-     "fmt": "Print 5x7 · PNG",
-     "size": "6.4 MB",
-     "url": "https://drive.google.com/uc?export=download&id=1wC_f4ZkIr-wdvLD0AR-MgBBVtTvIc-BD"
-    },
-    {
-     "name": "Holiday Maple Caramel sign",
-     "fmt": "Print 8.5x11 · PNG",
-     "size": "6.9 MB",
-     "url": "https://drive.google.com/uc?export=download&id=19gK1lPaHVFpHYC2HjFbpsRDzXzL3PDPL"
-    },
-    {
-     "name": "Holiday Maple Caramel TV screen",
-     "fmt": "TV 1920×1080 · PNG",
-     "size": "4.9 MB",
-     "url": "https://drive.google.com/uc?export=download&id=100sGkXwp2t6n4xWvS0ywSZ1cmOpcRSWO"
-    }
-   ],
-   "folder": "https://drive.google.com/drive/folders/1P94EPem0rEJmBPJ3JJOjJ_OKRxCCgTQe"
-  },
-  {
-   "name": "Cannabutter: The Perfect Gift",
-   "when": "Holiday season (evergreen)",
-   "desc": "Position Big Pete's Cannabutter as a holiday gift for home bakers. Put the sign by the register or on the cannabutter shelf and run the TV slide through December.",
-   "img": "t/p_perfectgift.webp",
-   "files": [
-    {
-     "name": "Counter sign",
-     "fmt": "Print 5x7 · JPG",
-     "size": "0.6 MB",
-     "url": "https://drive.google.com/uc?export=download&id=10O9VNm9uqdor7-kl8_IdWJp835v_Bh4X"
-    },
-    {
-     "name": "Poster",
-     "fmt": "Print 8x10 · JPG",
-     "size": "1.0 MB",
-     "url": "https://drive.google.com/uc?export=download&id=16w0lKChOUmuG9MejFeuHYPhfUMCoIboq"
-    },
-    {
-     "name": "TV slide",
-     "fmt": "1920x1080 · JPG",
-     "size": "0.5 MB",
-     "url": "https://drive.google.com/uc?export=download&id=16bnCKDUcceLK5fHVRYpg7s5PXB59FFai"
-    },
-    {
-     "name": "Recipe book to share with cannabutter buyers",
-     "fmt": "PDF",
-     "size": "5 MB",
-     "url": "https://drive.google.com/uc?export=download&id=1ZBeB8ALDflT2IZ20DydTwRybRag6tPHw",
-     "thumb": "t/tr_cookbook_white.webp"
-    }
-   ],
-   "folder": "https://drive.google.com/drive/folders/1u0ITCraYXmPBIs8vhQLDz1LoMzb1nUkT"
-  },
-  {
-   "name": "The Perfect Stocking Stuffer",
-   "when": "Holiday season (evergreen)",
-   "desc": "\"Even Santa loves cookies.\" A ready-to-post square for your store's Instagram, menu banner or email in the weeks before Christmas.",
-   "img": "t/p_stocking.webp",
-   "files": [
-    {
-     "name": "Social post",
-     "fmt": "1080x1080 · JPG",
-     "size": "0.2 MB",
-     "url": "https://drive.google.com/uc?export=download&id=1EIHICCcWFnbeoZIsNJYIC8xeOw6jtKdN"
-    }
-   ],
-   "folder": "https://drive.google.com/drive/folders/1u0ITCraYXmPBIs8vhQLDz1LoMzb1nUkT"
-  },
-  {
    "name": "2026 Farmers Cup Winner",
    "when": "Evergreen",
    "desc": "Award badge and packaging shot to show off the win at the counter and online.",
@@ -1114,19 +1038,47 @@
   {
    "name": "Fresh Baked Club",
    "when": "Ongoing",
-   "desc": "Big Pete's free customer club. This season, members get our Holiday Recipe Book. Print the 5x7 sign for your counter; the QR takes shoppers straight to signup.",
-   "img": "t/p_fbc.webp",
+   "desc": "Big Pete's free customer club. Members get two free cannabutter cookbooks and first looks at new flavors. Print the 5x7 sign for your counter; the QR takes shoppers straight to signup.",
+   "img": "https://lh3.googleusercontent.com/d/1W_ghwviLkDTFqwvGuaP-gM6b9sPSThg2=w857",
    "link": "https://www.bigpetestreats.com/fresh-baked-club",
    "cta": "Open signup page",
    "files": [
     {
-     "name": "Fresh Baked Club holiday sign",
-     "fmt": "Print 5x7 · PNG",
-     "size": "4.2 MB",
-     "url": "https://drive.google.com/uc?export=download&id=1-xUq1eVf3vr68ZWkvMG6RCHCXsdXdAeh"
+     "name": "Fresh Baked Club sign",
+     "fmt": "Print 5x7 · JPG",
+     "size": "0.8 MB",
+     "url": "https://drive.google.com/uc?export=download&id=1W_ghwviLkDTFqwvGuaP-gM6b9sPSThg2"
     }
    ],
-   "added": "2026-12-07"
+   "added": "2026-12-28",
+   "fb": "t/p_fbc.webp"
+  },
+  {
+   "name": "Holiday Maple Caramel Crispy",
+   "when": "While supplies last",
+   "desc": "Signs for stores that still have the limited Maple Caramel crispy treat on the shelf.",
+   "img": "t/p_maple.webp",
+   "files": [
+    {
+     "name": "Holiday Maple Caramel sign",
+     "fmt": "Print 5x7 · PNG",
+     "size": "6.4 MB",
+     "url": "https://drive.google.com/uc?export=download&id=1wC_f4ZkIr-wdvLD0AR-MgBBVtTvIc-BD"
+    },
+    {
+     "name": "Holiday Maple Caramel sign",
+     "fmt": "Print 8.5x11 · PNG",
+     "size": "6.9 MB",
+     "url": "https://drive.google.com/uc?export=download&id=19gK1lPaHVFpHYC2HjFbpsRDzXzL3PDPL"
+    },
+    {
+     "name": "Holiday Maple Caramel TV screen",
+     "fmt": "TV 1920×1080 · PNG",
+     "size": "4.9 MB",
+     "url": "https://drive.google.com/uc?export=download&id=100sGkXwp2t6n4xWvS0ywSZ1cmOpcRSWO"
+    }
+   ],
+   "folder": "https://drive.google.com/drive/folders/1P94EPem0rEJmBPJ3JJOjJ_OKRxCCgTQe"
   }
  ],
  "logos": [
@@ -1237,10 +1189,12 @@
   }
  ],
  "feature": {
-  "kicker": "New for the holidays",
-  "title": "Holiday Maple Caramel Crispy Treat",
-  "desc": "Our limited holiday release: crispy rice and marshmallow with maple caramel, made with Big Pete's cannabutter. 100mg, pre-cut into 10 pieces. Available while supplies last, so get it on your shelf and menu now.",
-  "img": "t/m_BigPetes_Crispy_HolidayMapleCaramel_100mg_Indica_01-Hero.webp",
+  "until": "2027-01-03",
+  "kicker": "New Year, New Me · Jan 1 to 3",
+  "title": "Gummies made with real fruit juice",
+  "desc": "Buy one, get one 50% off Big Pete's Live Rosin Gummies, January 1 through 3. Fast-acting, vegan and only 1g of sugar per gummy. Order now so your shelf is ready, and grab the signs below.",
+  "img": "https://lh3.googleusercontent.com/d/18FVhOxaFHrv3nOkC6QtZZTVsVvl9KdQT=w1000",
+  "fb": "t/cal_ny_prev.webp",
   "ctas": [
    {
     "label": "Order on Waveform",
@@ -1249,7 +1203,7 @@
    },
    {
     "label": "Get the signs",
-    "href": "#promos"
+    "href": "#calendar"
    },
    {
     "label": "Wholesale price sheet",
@@ -1258,23 +1212,44 @@
     "alt": true
    }
   ],
+  "alsoTitle": "The gummy lineup",
   "also": [
    {
-    "name": "Cannabutter: The Perfect Gift",
-    "img": "t/p_perfectgift.webp",
-    "href": "#promos"
+    "name": "Strawberry & Watermelon",
+    "img": "t/m_BigPetes_Gummies_StrawberryWatermelon_100mg-10Pack_Indica_01-Hero.webp",
+    "href": "#menu",
+    "line": "Gummies"
    },
    {
-    "name": "Fresh Baked Club holiday recipe book",
-    "img": "t/p_fbc.webp",
-    "href": "#promos"
+    "name": "Pineapple & Guava",
+    "img": "t/m_BigPetes_Gummies_PineappleGuava_100mg-10Pack_Sativa_01-Hero.webp",
+    "href": "#menu",
+    "line": "Gummies"
    },
    {
-    "name": "The Perfect Stocking Stuffer",
-    "img": "t/p_stocking.webp",
-    "href": "#promos"
+    "name": "Sleepytime Cherries & Berries",
+    "img": "t/m_BigPetes_Gummies_CherriesBerries_100mg-50mgCBN-10Pack_Indica_01-Hero.webp",
+    "href": "#menu",
+    "line": "Gummies"
    }
-  ]
+  ],
+  "after": {
+   "kicker": "Live Rosin Gummies",
+   "desc": "Fast-acting, vegan and only 1g of sugar per gummy. Two fruit flavors in every bag, 10 gummies of 10mg each. Keep all three on your shelf and menu.",
+   "ctas": [
+    {
+     "label": "Order on Waveform",
+     "href": "https://ksslive.com/ca/shop",
+     "ext": true
+    },
+    {
+     "label": "Wholesale price sheet",
+     "href": "https://drive.google.com/uc?export=download&id=1FZaMtX7-qSyffaV71bCw-RlGDA3khpKN",
+     "ext": true,
+     "alt": true
+    }
+   ]
+  }
  },
  "calendar": {
   "title": "Q1 2027 promo calendar",
@@ -1407,7 +1382,7 @@
   ],
   "contact": "anthony@bigpetestreats.com"
  },
- "updated": "2026-12-07",
+ "updated": "2026-12-28",
  "brand": {
   "tagline": "Cookies That Treat You Right",
   "groups": [
@@ -1488,7 +1463,7 @@
    "img": "t/m_BigPetes_Cookie_ChocolateChip_100mg-10Pack_Indica_01-Hero.webp"
   },
   "Gummies": {
-   "blurb": "Fast-acting live rosin gummies, 10 x 10mg, 1g of sugar each.",
+   "blurb": "Made with real fruit juice. Fast-acting live rosin gummies, 10 x 10mg, only 1g of sugar each.",
    "img": "t/m_BigPetes_Gummies_StrawberryWatermelon_100mg-10Pack_Indica_01-Hero.webp"
   },
   "Sour Belts": {
@@ -1501,9 +1476,128 @@
   }
  },
  "track": "https://script.google.com/macros/s/AKfycbxlGO90xse-3b93kgJMI27yVkctrBWCn9wzRZImHbWzRrP4K4yZF9J2hVJrtsJjBiwW1Q/exec",
- "theme": "holiday",
+ "theme": "newyear",
  "banner": {
-  "html": "<b><span class=\"lg2\">Holiday Maple Caramel Crispy Treat</span><span class=\"sm\">Holiday Crispy Treat</span></b> is back<span class=\"lg2\"> for a limited time</span>. <u>Order now &rarr;</u>",
-  "href": "https://ksslive.com/ca/shop"
+  "until": "2027-01-03",
+  "html": "<b>New Year, New Me:</b> BOGO 50% off gummies<span class=\"lg2\">, January 1 to 3</span>. <u>Get the signs &rarr;</u>",
+  "href": "#calendar",
+  "after": {
+   "html": "<b>Live Rosin Gummies</b><span class=\"lg2\"> are made with real fruit juice</span>. <u>Order now &rarr;</u>",
+   "href": "https://ksslive.com/ca/shop"
+  }
+ },
+ "holidayArchive": {
+  "feature": {
+   "kicker": "New for the holidays",
+   "title": "Holiday Maple Caramel Crispy Treat",
+   "desc": "Our limited holiday release: crispy rice and marshmallow with maple caramel, made with Big Pete's cannabutter. 100mg, pre-cut into 10 pieces. Available while supplies last, so get it on your shelf and menu now.",
+   "img": "t/m_BigPetes_Crispy_HolidayMapleCaramel_100mg_Indica_01-Hero.webp",
+   "ctas": [
+    {
+     "label": "Order on Waveform",
+     "href": "https://ksslive.com/ca/shop",
+     "ext": true
+    },
+    {
+     "label": "Get the signs",
+     "href": "#promos"
+    },
+    {
+     "label": "Wholesale price sheet",
+     "href": "https://drive.google.com/uc?export=download&id=1FZaMtX7-qSyffaV71bCw-RlGDA3khpKN",
+     "ext": true,
+     "alt": true
+    }
+   ],
+   "also": [
+    {
+     "name": "Cannabutter: The Perfect Gift",
+     "img": "t/p_perfectgift.webp",
+     "href": "#promos"
+    },
+    {
+     "name": "Fresh Baked Club holiday recipe book",
+     "img": "t/p_fbc.webp",
+     "href": "#promos"
+    },
+    {
+     "name": "The Perfect Stocking Stuffer",
+     "img": "t/p_stocking.webp",
+     "href": "#promos"
+    }
+   ]
+  },
+  "banner": {
+   "html": "<b><span class=\"lg2\">Holiday Maple Caramel Crispy Treat</span><span class=\"sm\">Holiday Crispy Treat</span></b> is back<span class=\"lg2\"> for a limited time</span>. <u>Order now &rarr;</u>",
+   "href": "https://ksslive.com/ca/shop"
+  },
+  "promos": [
+   {
+    "name": "Cannabutter: The Perfect Gift",
+    "when": "Holiday season (evergreen)",
+    "desc": "Position Big Pete's Cannabutter as a holiday gift for home bakers. Put the sign by the register or on the cannabutter shelf and run the TV slide through December.",
+    "img": "t/p_perfectgift.webp",
+    "files": [
+     {
+      "name": "Counter sign",
+      "fmt": "Print 5x7 · JPG",
+      "size": "0.6 MB",
+      "url": "https://drive.google.com/uc?export=download&id=10O9VNm9uqdor7-kl8_IdWJp835v_Bh4X"
+     },
+     {
+      "name": "Poster",
+      "fmt": "Print 8x10 · JPG",
+      "size": "1.0 MB",
+      "url": "https://drive.google.com/uc?export=download&id=16w0lKChOUmuG9MejFeuHYPhfUMCoIboq"
+     },
+     {
+      "name": "TV slide",
+      "fmt": "1920x1080 · JPG",
+      "size": "0.5 MB",
+      "url": "https://drive.google.com/uc?export=download&id=16bnCKDUcceLK5fHVRYpg7s5PXB59FFai"
+     },
+     {
+      "name": "Recipe book to share with cannabutter buyers",
+      "fmt": "PDF",
+      "size": "5 MB",
+      "url": "https://drive.google.com/uc?export=download&id=1ZBeB8ALDflT2IZ20DydTwRybRag6tPHw",
+      "thumb": "t/tr_cookbook_white.webp"
+     }
+    ],
+    "folder": "https://drive.google.com/drive/folders/1u0ITCraYXmPBIs8vhQLDz1LoMzb1nUkT"
+   },
+   {
+    "name": "The Perfect Stocking Stuffer",
+    "when": "Holiday season (evergreen)",
+    "desc": "\"Even Santa loves cookies.\" A ready-to-post square for your store's Instagram, menu banner or email in the weeks before Christmas.",
+    "img": "t/p_stocking.webp",
+    "files": [
+     {
+      "name": "Social post",
+      "fmt": "1080x1080 · JPG",
+      "size": "0.2 MB",
+      "url": "https://drive.google.com/uc?export=download&id=1EIHICCcWFnbeoZIsNJYIC8xeOw6jtKdN"
+     }
+    ],
+    "folder": "https://drive.google.com/drive/folders/1u0ITCraYXmPBIs8vhQLDz1LoMzb1nUkT"
+   },
+   {
+    "name": "Fresh Baked Club",
+    "when": "Ongoing",
+    "desc": "Big Pete's free customer club. This season, members get our Holiday Recipe Book. Print the 5x7 sign for your counter; the QR takes shoppers straight to signup.",
+    "img": "t/p_fbc.webp",
+    "link": "https://www.bigpetestreats.com/fresh-baked-club",
+    "cta": "Open signup page",
+    "files": [
+     {
+      "name": "Fresh Baked Club holiday sign",
+      "fmt": "Print 5x7 · PNG",
+      "size": "4.2 MB",
+      "url": "https://drive.google.com/uc?export=download&id=1-xUq1eVf3vr68ZWkvMG6RCHCXsdXdAeh"
+     }
+    ],
+    "added": "2026-12-07"
+   }
+  ]
  }
 }
