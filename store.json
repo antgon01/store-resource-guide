@@ -1255,9 +1255,9 @@
   "title": "Q1 2027 promo calendar",
   "quarter": "Q1 2027",
   "how": [
-   "Want to run a promo? Email your Waveform or Big Pete's rep to sign your store up.",
+   "Tap “Sign up your store” on a promo below. For any other promo, email your Waveform or Big Pete's rep.",
    "Run the offer on the listed dates. Signs, TV slides and social posts post here about 30 days before each promo.",
-   "Send your sales report after the promo and we credit your account."
+   "Send your sales report within 14 days after the promo. We credit your account that same % of the wholesale price."
   ],
   "items": [
    {
@@ -1343,7 +1343,11 @@
      }
     ],
     "folder": "https://drive.google.com/drive/folders/17tJva-OlS_u8kt3XZQ5vtzm3KJgbpcu9",
-    "preview": "t/cal_vd_prev.webp"
+    "preview": "t/cal_vd_prev.webp",
+    "signup": {
+     "url": "signup/?promo=treats-2027",
+     "close": "2027-02-12"
+    }
    },
    {
     "start": "2027-03-17",
@@ -1377,12 +1381,16 @@
      }
     ],
     "folder": "https://drive.google.com/drive/folders/1RYu7LvWqw-a59LGRC84kM3PSoC2sZJ3d",
-    "preview": "t/cal_sp_prev.webp"
+    "preview": "t/cal_sp_prev.webp",
+    "signup": {
+     "url": "signup/?promo=stpat-2027",
+     "close": "2027-03-16"
+    }
    }
   ],
   "contact": "anthony@bigpetestreats.com"
  },
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "brand": {
   "tagline": "Cookies That Treat You Right",
   "groups": [
