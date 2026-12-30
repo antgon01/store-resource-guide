@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Big Pete's promo sign-up</title>
+<meta name="claude:search" content="Sign-up form where Big Pete's retail partners join upcoming in-store promos. A buyer or rep picks one or more stores, ticks promos, sees the credit per unit and sends the form. Olive, lime and red, matching the Store Resource Guide.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#12160a);--ink:light-dark(#111,#f1f4e8);--mut:light-dark(#5d6152,#aab09c);--olive:#31400E;--lime:#93D500;--red:#C8202F;--card:light-dark(#fff,#1a2010);--line:light-dark(#d5dac8,#3a4527);--soft:light-dark(#f5f8ec,#1d2412);--grn:light-dark(#31400E,#cfe79a);--err:light-dark(#b3121f,#ff9a9f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Arial,Helvetica,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Arial,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+button,input{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(4vw,16px)}a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--olive);color:#fff;border-bottom:4px solid var(--lime)}
+.hd{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center;padding-top:20px;padding-bottom:22px}
+.hd img{width:clamp(84px,12vw,124px);height:auto;display:block}.hd h1{font-size:clamp(32px,5vw,48px)}.hd p{margin:6px 0 0;color:#e2edc8;max-width:58ch}
+</style>
+<header><div class="wrap hd"><img src="../logo-white.png" alt="Big Pete's, Santa Cruz, CA" width="640" height="475"><div><h1>Sign your store up for our promos</h1><p>Run the offer, get credited back, and we'll send customers your way from our website and emails.</p></div></div></header>
+<style>
+form{padding:12px 0 40px}
+fieldset{border:0;margin:34px 0 0;padding:0}legend{padding:0;font:700 28px/1.05 "Barlow Condensed",sans-serif}
+.hint{margin:6px 0 14px;color:var(--mut);max-width:62ch}
+.pros{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.pro{display:grid;grid-template-columns:132px minmax(0,1fr);border:2px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card);cursor:pointer;position:relative}
+.pro:has(:checked){border-color:var(--red);background:var(--soft)}.pro img{width:100%;height:auto;align-self:center;display:block}
+.pro .t{padding:14px 52px 14px 16px;display:grid;gap:3px;align-content:center}.pro h3{font-size:24px}.pro b{font:600 18px/1.25 "Barlow Semi Condensed",sans-serif}.pro span{font-size:14px;color:var(--mut)}
+.pro input{position:absolute;right:14px;top:14px;width:26px;height:26px;accent-color:var(--red);margin:0}.pro:has(:focus-visible){outline:3px solid var(--red);outline-offset:2px}
+.next{margin:16px 0 0;padding:14px 16px;background:var(--soft);border-radius:12px;font-size:15px}.next ul{margin:6px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 24px}
+@media(max-width:760px){.pros,.next ul{grid-template-columns:1fr}.pro{grid-template-columns:104px minmax(0,1fr)}}
+</style>
+<main class="wrap"><form id="f" novalidate>
+<fieldset><legend>Pick your promos</legend><p class="hint">Choose as many as you like.</p><div class="pros" id="pros"></div><div class="next" id="next"></div></fieldset>
+<style>
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px 36px;margin-top:32px;padding:22px;border-radius:16px;background:var(--olive);color:#fff}
+.how h2{font-size:28px}.how ol{margin:10px 0 0;padding-left:20px}.how li{margin:6px 0}.how table{width:100%;border-collapse:collapse;font-size:15px}.how th{text-align:left;color:#cfe0a8;font-weight:400;font-size:13px}
+.how td,.how th{padding:7px 0;border-bottom:1px solid #55672a}.how td+td,.how th+th{text-align:right;padding-left:10px;font-variant-numeric:tabular-nums}.how td:last-child{color:var(--lime);font-weight:700}.how small{display:block;margin-top:8px;font-size:13px;color:#cfe0a8}
+@media(max-width:760px){.how{grid-template-columns:1fr;padding:18px}}
+</style>
+<section class="how"><div><h2>How the credit works</h2><ol><li>Take the promo discount off your shelf price on the promo dates.</li><li>Send us your sales report within 14 days after the promo ends.</li><li>We credit your account the same percentage of the <b>wholesale price</b> for every unit sold on promo.</li></ol></div>
+<div><table><thead><tr><th>20% off promo</th><th>Wholesale</th><th>Your credit per unit</th></tr></thead><tbody id="cr"></tbody></table><small>Based on current wholesale prices.</small></div></section>
+<style>
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px}label.l{display:grid;gap:5px;font-weight:700;font-size:15px}label.l i{font-weight:400;font-style:normal;color:var(--mut)}
+input.i{width:100%;height:48px;border:1.5px solid var(--line);border-radius:10px;padding:0 14px;background:var(--card);font-size:16px;font-weight:400}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.seg label{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1.5px solid var(--line);border-radius:22px;cursor:pointer}.seg label:has(:checked){border-color:var(--grn);background:var(--soft)}.seg input{accent-color:var(--red);width:18px;height:18px;margin:0}
+.pick{position:relative}#hits{position:absolute;z-index:4;left:0;right:0;top:52px;margin:0;padding:6px;list-style:none;background:var(--card);border:1.5px solid var(--line);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.18);max-height:300px;overflow:auto}
+#hits li{padding:10px 12px;border-radius:8px;cursor:pointer}#hits li[aria-selected=true],#hits li:hover{background:var(--soft)}#hits span{color:var(--mut);font-size:14px}
+#chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}#chips button{display:inline-flex;gap:8px;align-items:center;min-height:44px;padding:6px 16px;border:0;border-radius:22px;background:var(--olive);color:#fff;cursor:pointer;text-align:left}
+.ag{display:grid;grid-template-columns:26px minmax(0,1fr);gap:12px;margin:14px 0;cursor:pointer}.ag input{width:24px;height:24px;margin:0;accent-color:var(--red)}
+.go{min-height:52px;padding:0 32px;border:0;border-radius:26px;background:var(--red);color:#fff;font:700 20px "Barlow Semi Condensed",sans-serif;cursor:pointer}.go:disabled{opacity:.6}
+#er{color:var(--err);font-weight:700;margin:14px 0 0;min-height:1.5em}.hp{position:absolute;left:-9999px}
+#ok{padding:44px 0 60px;max-width:640px}#ok h2{font-size:44px}#ok ul{padding-left:20px}
+@media(max-width:600px){.two{grid-template-columns:1fr}.go{width:100%}}
+</style>
+<fieldset><legend>Your store</legend><p class="hint">Signing up more than one location? Add each one.</p>
+<div class="pick"><input class="i" id="st" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list" autocomplete="off" placeholder="Start typing your store name or city" aria-label="Store name or city"><ul id="hits" role="listbox" hidden></ul></div><div id="chips" aria-live="polite"></div></fieldset>
+<fieldset><legend>Your contact info</legend><div class="seg" style="margin-top:14px"><label><input type="radio" name="who" id="w1" value="Store" checked>I work at the store</label><label><input type="radio" name="who" id="w2" value="Rep">I'm a Big Pete's or Waveform rep</label></div>
+<div class="two"><label class="l" for="nm"><span>Your name</span><input class="i" id="nm" autocomplete="name"></label><label class="l" for="em"><span>Email</span><input class="i" id="em" type="email" autocomplete="email"></label><label class="l" for="nt" style="grid-column:1/-1"><span>Anything we should know? <i>(optional)</i></span><input class="i" id="nt" maxlength="500"></label></div>
+<input class="hp" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="ag" style="margin-top:22px"><input type="checkbox" id="ag"><span>We'll run the offer on the promo dates and send a sales report within 14 days after each promo ends. Big Pete's can list the store by name on its website and in emails.</span></label></fieldset>
+<p id="er" role="alert"></p><button class="go" id="go">Sign up</button>
+</form><div id="ok" tabindex="-1" hidden></div></main>
+<style>footer{background:var(--olive);color:#e2edc8;padding:24px 0;font-size:14px}footer p{margin:0 0 8px}footer mark{background:#ffd76a;color:#111;padding:0 4px}</style>
+<footer><div class="wrap"><p>Questions? Anthony Gonzales, <a href="mailto:anthony@bigpetestreats.com">anthony@bigpetestreats.com</a>. Signs and TV slides: <a href="https://srg.bigpetestreats.com">srg.bigpetestreats.com</a></p><p><mark>DCC-10002397</mark> · For use only by adults 21 and older. Keep out of reach of children.</p></div></footer>
+<script>
+{
+/* Set ENDPOINT to the Apps Script web app URL to go live. */
+const ENDPOINT="https://script.google.com/macros/s/AKfycbySbsZft6ZVE4-EBRjCqy-qnPZbuCoCLNmebx59zvfaScuTU9yiJ-PWFQLajfg7oggg/exec";
+/* open/close = first and last day a store can sign up. Same ids as the shopper page and the script. */
+const PROMOS=[
+{id:"treats-2027",name:"Treats for Your Sweets",dates:"Sat, Feb 13 to Mon, Feb 15",report:"Mar 1",offer:"20% off all Big Pete's Treats",img:"../t/cal_vd_prev.webp",open:"2026-12-29",close:"2027-02-12"},
+{id:"stpat-2027",name:"St. Patrick's Day",dates:"Wed, Mar 17",report:"Mar 31",offer:"20% off all Big Pete's Treats",img:"../t/cal_sp_prev.webp",open:"2026-12-29",close:"2027-03-16"},
+{id:"420-2027",name:"4/20",dates:"Apr 16 to 20",offer:"40% off all Big Pete's Treats",open:"2027-03-01",close:"2027-04-15"},
+{id:"mothers-2027",name:"Mother's Day",dates:"May 7 to 9",offer:"20% off gummies",open:"2027-03-01",close:"2027-05-06"},
+{id:"chocchip-2027",name:"National Chocolate Chip Day",dates:"May 14",offer:"30% off chocolate chip cookies",open:"2027-03-01",close:"2027-05-13"},
+{id:"memorial-2027",name:"Memorial Day",dates:"May 28 to 31",offer:"20% off all Big Pete's Treats",open:"2027-03-01",close:"2027-05-27"},
+{id:"fathers-2027",name:"Father's Day",dates:"Jun 18 to 20",offer:"20% off gummies",open:"2027-03-01",close:"2027-06-17"}];
+const PRICES=[["Cookies, 10 Pack",9.49],["Extra-Strength cookie",7.49],["Crispy Treats",7.99],["Gummies and Sour Belts",7.99],["Cannabutter, 1,000mg",23.95]];
+const $=i=>document.getElementById(i),esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const d=new Date(),today=[d.getFullYear(),d.getMonth()+1,d.getDate()].map(x=>String(x).padStart(2,"0")).join("-");
+const day=s=>new Date(s+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"});
+const OPEN=PROMOS.filter(p=>p.open<=today&&today<=p.close),SOON=PROMOS.filter(p=>p.open>today);
+let S=[],picked=[],hits=[],cur=-1;
+$("cr").innerHTML=PRICES.map(([n,w])=>`<tr><td>${n}</td><td>$${w.toFixed(2)}</td><td>$${(w*.2).toFixed(2)}</td></tr>`).join("");
+$("pros").innerHTML=OPEN.map(p=>`<label class="pro"${p.img?"":' style="grid-template-columns:1fr"'}>${p.img?`<img src="${p.img}" alt="">`:""}<span class="t" style="color:inherit"><h3>${esc(p.name)}</h3><b>${esc(p.offer)}</b><span>${esc(p.dates)}</span><span>Sign up by ${day(p.close)}</span></span><input type="checkbox" id="p-${p.id}" value="${p.id}" aria-label="${esc(p.name)}"></label>`).join("")||"<p>No promos are open for sign-up right now.</p>";
+$("next").hidden=!SOON.length;if(SOON.length)$("next").innerHTML=`<b>Coming in Q2.</b> Sign-ups open ${day(SOON[0].open)}.<ul>${SOON.map(p=>`<li>${esc(p.name)}, ${esc(p.dates)}: ${esc(p.offer)}</li>`).join("")}</ul>`;
+const key=s=>(s[0]+"|"+s[1]).toLowerCase(),norm=s=>s.toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+function chips(){$("chips").innerHTML=picked.map((s,i)=>`<button type="button" data-i="${i}" aria-label="Remove ${esc(s[0])}">${esc(s[0])}${s[1]&&!s[0].includes(s[1])?", "+esc(s[1]):""}${s[2]?" (new)":""}<span aria-hidden="true">✕</span></button>`).join("")}
+function shut(){$("hits").hidden=true;$("st").setAttribute("aria-expanded","false");$("st").removeAttribute("aria-activedescendant");cur=-1}
+function look(){const q=norm($("st").value);if(q.length<2)return shut();const w=q.split(" "),have=new Set(picked.map(key));
+ hits=S.filter(s=>{const h=norm(s[0]+" "+s[1]);return!have.has(key(s))&&w.every(x=>h.includes(x))}).slice(0,12);
+ const typed=$("st").value.trim();if(!hits.some(s=>norm(s[0])===q))hits.push([typed,"",1]);
+ $("hits").innerHTML=hits.map((s,i)=>`<li role="option" id="h${i}" data-i="${i}" aria-selected="false">${s[2]?`<b>Add "${esc(s[0])}"</b> <span>not on our list yet</span>`:`${esc(s[0])} <span>${esc(s[1])}</span>`}</li>`).join("");$("hits").hidden=false;$("st").setAttribute("aria-expanded","true");cur=-1}
+function add(i){if(!hits[i])return;if(!picked.some(p=>key(p)===key(hits[i])))picked.push(hits[i]);$("st").value="";shut();chips();$("st").focus()}
+$("st").addEventListener("input",look);$("st").addEventListener("blur",()=>setTimeout(shut,150));
+$("st").addEventListener("keydown",e=>{if($("hits").hidden){if(e.key==="Enter")e.preventDefault();return}
+ if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();cur=(cur+(e.key==="ArrowDown"?1:-1)+hits.length)%hits.length;[...$("hits").children].forEach((l,i)=>l.setAttribute("aria-selected",i===cur));$("h"+cur).scrollIntoView({block:"nearest"});$("st").setAttribute("aria-activedescendant","h"+cur)}
+ else if(e.key==="Enter"){e.preventDefault();add(cur<0?0:cur)}else if(e.key==="Escape")shut()});
+$("hits").addEventListener("mousedown",e=>{const l=e.target.closest("li");if(l){e.preventDefault();add(+l.dataset.i)}});
+$("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(b){picked.splice(+b.dataset.i,1);chips()}});
+const state=()=>({picked,pro:OPEN.filter(p=>$("p-"+p.id).checked).map(p=>p.id),who:$("w2").checked,v:["st","nm","em","nt"].map(i=>$(i).value),ag:$("ag").checked});
+function bad(m,i){$("er").textContent=m;if(i)$(i).focus()}
+$("f").addEventListener("submit",async e=>{e.preventDefault();const x=state(),[,nm,em,nt]=x.v.map(s=>s.trim());
+ if(!x.pro.length)return bad("Pick at least one promo.",OPEN[0]&&"p-"+OPEN[0].id);
+ if(!picked.length)return bad($("st").value.trim()?"Choose your store from the list so we get the right location.":"Add your store.","st");
+ if(!nm)return bad("Enter your name.","nm");
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em))return bad("Enter a valid email.","em");
+ if(!x.ag)return bad("Please check the box to confirm the promo terms.","ag");
+ bad("");$("go").disabled=true;$("go").textContent="Sending...";
+ let held=[];try{const r=await fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({promos:x.pro,stores:picked.map(s=>({name:s[0],city:s[1],isNew:!!s[2]})),role:x.who?"Rep":"Store",name:nm,email:em,notes:nt,hp:$("hp").value})});const j=await r.json();if(!j.ok)throw 0;held=j.pending||[]
+  const n=picked.map(s=>esc(s[0]));$("ok").innerHTML=`<h2>Thanks, ${esc(nm.split(/\s+/)[0])}!</h2><p>${"You're signed up. "+(held.length?`We'll double-check ${held.map(esc).join(", ")} before listing it, since it isn't on our store list yet.`:"We'll list your store on our deals page.")}</p><p><b>${n.join(", ")}</b></p><ul>${OPEN.filter(p=>x.pro.includes(p.id)).map(p=>`<li>${esc(p.name)}, ${esc(p.dates)}: ${esc(p.offer)}${p.report?`. Sales report due ${p.report}.`:""}</li>`).join("")}</ul><p>Next, grab your signs and TV slides at <a href="https://srg.bigpetestreats.com/#calendar">srg.bigpetestreats.com</a>.</p>`;
+  $("f").hidden=true;$("ok").hidden=false;$("ok").focus();scrollTo(0,0);
+ }catch(_){bad("That didn't go through. Please try again, or email anthony@bigpetestreats.com.")}
+ $("go").disabled=false;$("go").textContent="Sign up"});
+fetch(ENDPOINT+"?stores=1").then(r=>r.json()).then(j=>{S=j.stores||[];if(document.activeElement===$("st"))look()}).catch(()=>{});
+const want=new URLSearchParams(location.search).get("promo");if(want&&$("p-"+want))$("p-"+want).checked=true;
+}
+</script></body></html>
