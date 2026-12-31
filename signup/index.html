@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Big Pete's promo sign-up</title>
-<meta name="claude:search" content="Sign-up form where Big Pete's retail partners join upcoming in-store promos. A buyer or rep picks one or more stores, ticks promos, sees the credit per unit and sends the form. Olive, lime and red, matching the Store Resource Guide.">
+<meta name="claude:search" content="Sign-up form where Big Pete's retail partners join upcoming in-store promos. A buyer or rep picks one or more stores, ticks promos, sees how the credit works and sends the form. Olive, lime and red, matching the Store Resource Guide.">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#12160a);--ink:light-dark(#111,#f1f4e8);--mut:light-dark(#5d6152,#aab09c);--olive:#31400E;--lime:#93D500;--red:#C8202F;--card:light-dark(#fff,#1a2010);--line:light-dark(#d5dac8,#3a4527);--soft:light-dark(#f5f8ec,#1d2412);--grn:light-dark(#31400E,#cfe79a);--err:light-dark(#b3121f,#ff9a9f)}
@@ -39,8 +39,8 @@ fieldset{border:0;margin:34px 0 0;padding:0}legend{padding:0;font:700 28px/1.05 
 .how td,.how th{padding:7px 0;border-bottom:1px solid #55672a}.how td+td,.how th+th{text-align:right;padding-left:10px;font-variant-numeric:tabular-nums}.how td:last-child{color:var(--lime);font-weight:700}.how small{display:block;margin-top:8px;font-size:13px;color:#cfe0a8}
 @media(max-width:760px){.how{grid-template-columns:1fr;padding:18px}}
 </style>
-<section class="how"><div><h2>How the credit works</h2><ol><li>Take the promo discount off your shelf price on the promo dates.</li><li>Send us your sales report within 14 days after the promo ends.</li><li>We credit your account the same percentage of the <b>wholesale price</b> for every unit sold on promo.</li></ol></div>
-<div><table><thead><tr><th>20% off promo</th><th>Wholesale</th><th>Your credit per unit</th></tr></thead><tbody id="cr"></tbody></table><small>Based on current wholesale prices.</small></div></section>
+<section class="how"><div><h2>How the credit works</h2><ol><li>Take the promo discount off your shelf price on the promo dates.</li><li>Send us your sales report within 14 days after the promo ends.</li><li>We credit your account the same percentage of <b>your wholesale price</b>, the price you pay us, for every unit sold on promo.</li></ol></div>
+<div><table><thead><tr><th>Example: 20% off</th><th>List wholesale</th><th>Credit per unit</th></tr></thead><tbody id="cr"></tbody></table><small><b>Your credit may be different.</b> These examples use our list wholesale prices. We calculate yours from the wholesale price your store pays.</small></div></section>
 <style>
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px}label.l{display:grid;gap:5px;font-weight:700;font-size:15px}label.l i{font-weight:400;font-style:normal;color:var(--mut)}
 input.i{width:100%;height:48px;border:1.5px solid var(--line);border-radius:10px;padding:0 14px;background:var(--card);font-size:16px;font-weight:400}
@@ -77,7 +77,7 @@ const PROMOS=[
 {id:"chocchip-2027",name:"National Chocolate Chip Day",dates:"May 14",offer:"30% off chocolate chip cookies",open:"2027-03-01",close:"2027-05-13"},
 {id:"memorial-2027",name:"Memorial Day",dates:"May 28 to 31",offer:"20% off all Big Pete's Treats",open:"2027-03-01",close:"2027-05-27"},
 {id:"fathers-2027",name:"Father's Day",dates:"Jun 18 to 20",offer:"20% off gummies",open:"2027-03-01",close:"2027-06-17"}];
-const PRICES=[["Cookies, 10 Pack",9.49],["Extra-Strength cookie",7.49],["Crispy Treats",7.99],["Gummies and Sour Belts",7.99],["Cannabutter, 1,000mg",23.95]];
+const PRICES=[["Cookies, 10 Pack",9.49],["Crispy Treats",7.99],["Gummies and Sour Belts",7.99],["Cannabutter, 1,000mg",23.95]];
 const $=i=>document.getElementById(i),esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
 const d=new Date(),today=[d.getFullYear(),d.getMonth()+1,d.getDate()].map(x=>String(x).padStart(2,"0")).join("-");
 const day=s=>new Date(s+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"});
